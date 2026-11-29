@@ -28,7 +28,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    timeout-minutes: 5
+    timeout-minutes: 25
     permissions:
       contents: write
       pages: write

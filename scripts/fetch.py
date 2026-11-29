@@ -21,6 +21,9 @@ from scripts.extract_trends import extract_trends
 
 API_URL = "https://connpass.com/api/v2/events/"
 JST = timezone(timedelta(hours=9))
+# connpass API フリープランのレート制限（2026-11-04〜: 12秒に1リクエスト、1日100リクエストまで）
+REQUEST_INTERVAL_SECONDS = 12.5
+MAX_RETRIES = 3
 
 
 def filter_events(events: list[dict], config: dict, known_ids: set[int] | None = None) -> list[dict]:
@@ -123,29 +126,59 @@ def filter_events(events: list[dict], config: dict, known_ids: set[int] | None =
     return filtered
 
 
+def _parse_retry_after(response: requests.Response, default: float) -> float:
+    """Retry-After ヘッダがあれば秒数を返し、なければ default を返す。"""
+    raw = response.headers.get("Retry-After") if hasattr(response, "headers") else None
+    if raw is not None:
+        try:
+            return max(float(raw), default)
+        except ValueError:
+            pass
+    return default
+
+
+def _request_page(api_key: str, params: dict) -> dict:
+    """connpass API へ 1 リクエスト送信する（429 時はリトライする）。"""
+    for attempt in range(MAX_RETRIES + 1):
+        response = requests.get(
+            API_URL,
+            params=params,
+            headers={"X-API-Key": api_key},
+            timeout=30,
+        )
+        if response.status_code == 429 and attempt < MAX_RETRIES:
+            wait = _parse_retry_after(
+                response,
+                REQUEST_INTERVAL_SECONDS * (attempt + 1),
+            )
+            time.sleep(wait)
+            continue
+        response.raise_for_status()
+        return response.json()
+    raise RuntimeError("Unreachable")
+
+
 def fetch_events(api_key: str, days: int) -> list[dict]:
     """今後 days 日分のイベントを connpass API から取得する。
 
     ymd パラメータを日付ごとに指定して取得し、重複を排除する。
-    レート制限対策として各リクエスト間に 1 秒スリープする。
+    レート制限対策として各リクエスト間に REQUEST_INTERVAL_SECONDS 秒スリープする。
     """
     today = datetime.now(JST).date()
     all_events: dict[int, dict] = {}
+    is_first_request = True
 
     for offset in range(days):
         target_date = today + timedelta(days=offset)
         ymd = target_date.strftime("%Y%m%d")
         start = 1
         while True:
+            if not is_first_request:
+                time.sleep(REQUEST_INTERVAL_SECONDS)
+            is_first_request = False
+
             params = {"ymd": ymd, "count": 100, "start": start}
-            response = requests.get(
-                API_URL,
-                params=params,
-                headers={"X-API-Key": api_key},
-                timeout=30,
-            )
-            response.raise_for_status()
-            payload = response.json()
+            payload = _request_page(api_key, params)
             events = payload.get("events", [])
             for event in events:
                 all_events[event["id"]] = event
@@ -155,8 +188,6 @@ def fetch_events(api_key: str, days: int) -> list[dict]:
             if start + results_returned > results_available or results_returned == 0:
                 break
             start += results_returned
-            time.sleep(1)
-        time.sleep(1)
 
     return list(all_events.values())
 
