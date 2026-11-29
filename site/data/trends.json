@@ -1,72 +1,80 @@
 {
-  "updated_at": "2026-11-03T11:52:08+09:00",
+  "updated_at": "2026-11-30T02:04:54+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 249
+      "count": 234
     },
     {
       "term": "AWS",
-      "count": 39
-    },
-    {
-      "term": "エージェント",
-      "count": 33
-    },
-    {
-      "term": "Go",
-      "count": 28
+      "count": 60
     },
     {
       "term": "セキュリティ",
-      "count": 23
+      "count": 38
+    },
+    {
+      "term": "Go",
+      "count": 26
+    },
+    {
+      "term": "エージェント",
+      "count": 19
     },
     {
       "term": "Claude",
-      "count": 22
-    },
-    {
-      "term": "生成AI",
-      "count": 18
+      "count": 15
     },
     {
       "term": "Web",
-      "count": 17
+      "count": 15
     },
     {
-      "term": "デザイン",
+      "term": "生成AI",
+      "count": 14
+    },
+    {
+      "term": "Python",
       "count": 11
-    },
-    {
-      "term": "Copilot",
-      "count": 10
     },
     {
       "term": "LLM",
       "count": 10
     },
     {
-      "term": "テスト",
-      "count": 8
-    },
-    {
-      "term": "Codex",
-      "count": 7
-    },
-    {
-      "term": "Python",
-      "count": 7
-    },
-    {
       "term": "Ruby",
-      "count": 7
+      "count": 10
     },
     {
-      "term": "UX",
+      "term": "デザイン",
+      "count": 10
+    },
+    {
+      "term": "Copilot",
+      "count": 9
+    },
+    {
+      "term": "テスト",
+      "count": 9
+    },
+    {
+      "term": "脆弱性",
+      "count": 9
+    },
+    {
+      "term": "RAG",
       "count": 7
     },
     {
       "term": "SRE",
+      "count": 7
+    },
+    {
+      "term": "Azure",
+      "count": 6
+    },
+    {
+      "term": "UX",
       "count": 6
     },
     {
@@ -74,23 +82,31 @@
       "count": 5
     },
     {
-      "term": "QA",
-      "count": 5
-    },
-    {
-      "term": "React",
-      "count": 5
-    },
-    {
       "term": "MCP",
+      "count": 5
+    },
+    {
+      "term": "フロントエンド",
+      "count": 5
+    },
+    {
+      "term": "QA",
       "count": 4
     },
     {
-      "term": "Azure",
+      "term": "Databricks",
       "count": 3
     },
     {
-      "term": "脆弱性",
+      "term": "DevOps",
+      "count": 3
+    },
+    {
+      "term": "Kubernetes",
+      "count": 3
+    },
+    {
+      "term": "データ基盤",
       "count": 3
     },
     {
@@ -98,23 +114,15 @@
       "count": 2
     },
     {
-      "term": "DevOps",
+      "term": "Codex",
       "count": 2
     },
     {
-      "term": "Kubernetes",
-      "count": 2
+      "term": "Docker",
+      "count": 1
     },
     {
-      "term": "RAG",
-      "count": 2
-    },
-    {
-      "term": "データ基盤",
-      "count": 2
-    },
-    {
-      "term": "Databricks",
+      "term": "GCP",
       "count": 1
     },
     {
@@ -122,19 +130,19 @@
       "count": 1
     },
     {
-      "term": "Next.js",
+      "term": "Iceberg",
       "count": 1
     },
     {
-      "term": "Rust",
+      "term": "Kotlin",
       "count": 1
     },
     {
-      "term": "Terraform",
+      "term": "React",
       "count": 1
     },
     {
-      "term": "TypeScript",
+      "term": "Snowflake",
       "count": 1
     },
     {
