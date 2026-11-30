@@ -114,11 +114,19 @@ function renderFilters(trendTerms) {
 
 function selectFilter(key) {
   activeCategory = key;
-  document.querySelectorAll('.filter-chip').forEach((b) => {
-    b.classList.toggle('active', b.dataset.category === key);
-  });
+  if (key !== 'all' && !trendChipTerms.includes(key)) {
+    trendChipTerms = [key, ...trendChipTerms];
+    renderFilters(trendChipTerms);
+  } else {
+    document.querySelectorAll('.filter-chip').forEach((b) => {
+      b.classList.toggle('active', b.dataset.category === key);
+    });
+  }
   syncUrlTag(key);
   renderEvents();
+  window.dispatchEvent(new CustomEvent('connpass:filter-changed', {
+    detail: { category: key },
+  }));
 }
 
 function syncUrlTag(key) {

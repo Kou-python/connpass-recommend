@@ -42,10 +42,18 @@
     return typeof isApplied === 'function' ? isApplied(id) : false;
   }
 
+  function syncMarqueeActive(category) {
+    if (!marqueeTrack) return;
+    marqueeTrack.querySelectorAll('.marquee-pill').forEach((pill) => {
+      pill.classList.toggle('active', pill.dataset.term === category);
+    });
+  }
+
   function buildMarquee(trends) {
     if (!marqueeEl || !marqueeTrack || !trends || trends.length === 0) return;
 
     const items = trends.slice(0, 12);
+    const repeatCount = items.length < 10 ? Math.ceil(10 / items.length) : 1;
     marqueeTrack.innerHTML = '';
 
     function createGroup(isDuplicate) {
@@ -53,25 +61,31 @@
       group.className = 'marquee-group';
       if (isDuplicate) group.setAttribute('aria-hidden', 'true');
 
-      for (const item of items) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'marquee-pill';
-        if (isDuplicate) btn.tabIndex = -1;
-        btn.innerHTML = `<span class="marquee-hash">#${esc(item.term)}</span><span class="marquee-count">${item.count}</span>`;
-        btn.addEventListener('click', () => {
-          if (typeof selectFilter === 'function') {
-            selectFilter(item.term);
+      for (let rep = 0; rep < repeatCount; rep++) {
+        for (const item of items) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'marquee-pill';
+          btn.dataset.term = item.term;
+          if (isDuplicate || rep > 0) {
+            btn.tabIndex = -1;
+            if (!isDuplicate) btn.setAttribute('aria-hidden', 'true');
           }
-          const grid = document.getElementById('event-grid');
-          if (grid && typeof grid.scrollIntoView === 'function') {
-            grid.scrollIntoView({
-              behavior: prefersReducedMotion.matches ? 'auto' : 'smooth',
-              block: 'start',
-            });
-          }
-        });
-        group.appendChild(btn);
+          btn.innerHTML = `<span class="marquee-hash">#${esc(item.term)}</span><span class="marquee-count">${item.count}</span>`;
+          btn.addEventListener('click', () => {
+            if (typeof selectFilter === 'function') {
+              selectFilter(item.term);
+            }
+            const grid = document.getElementById('event-grid');
+            if (grid && typeof grid.scrollIntoView === 'function') {
+              grid.scrollIntoView({
+                behavior: prefersReducedMotion.matches ? 'auto' : 'smooth',
+                block: 'start',
+              });
+            }
+          });
+          group.appendChild(btn);
+        }
       }
       return group;
     }
@@ -79,6 +93,9 @@
     marqueeTrack.appendChild(createGroup(false));
     marqueeTrack.appendChild(createGroup(true));
     marqueeEl.hidden = false;
+    if (typeof activeCategory === 'string') {
+      syncMarqueeActive(activeCategory);
+    }
   }
 
   function pickSpotlightEvents(events) {
@@ -145,6 +162,19 @@
 
   function renderPreview(animateWipe) {
     if (picks.length === 0) return;
+
+    let restoreFocusSelector = null;
+    const activeEl = document.activeElement;
+    if (activeEl && previewEl.contains(activeEl)) {
+      if (activeEl.dataset && activeEl.dataset.dir) {
+        restoreFocusSelector = `.spotlight-arrow[data-dir="${activeEl.dataset.dir}"]`;
+      } else if (activeEl.dataset && activeEl.dataset.stepIndex !== undefined) {
+        restoreFocusSelector = `.spotlight-dot[data-step-index="${activeEl.dataset.stepIndex}"]`;
+      } else if (activeEl.classList && activeEl.classList.contains('spotlight-apply-btn')) {
+        restoreFocusSelector = '.spotlight-apply-btn';
+      }
+    }
+
     const item = picks[activeIndex] || picks[0];
     const event = item.event;
     const accent = STEP_ACCENTS[activeIndex % STEP_ACCENTS.length];
@@ -247,6 +277,13 @@
         setActiveIndex(next, true);
       });
     });
+
+    if (restoreFocusSelector) {
+      const target = previewEl.querySelector(restoreFocusSelector);
+      if (target && typeof target.focus === 'function') {
+        target.focus();
+      }
+    }
   }
 
   function renderSteps() {
@@ -338,17 +375,17 @@
     ctx.clearRect(0, 0, w, h);
 
     const cx = w * 0.5;
-    const cy = h * 0.42;
-    const baseR = Math.min(w, h) * 0.44;
+    const cy = h * 0.68;
+    const baseR = Math.min(w, h) * 0.48;
     const accent = STEP_ACCENTS[activeIndex % STEP_ACCENTS.length];
     const tiltX = 0.55 + scrollProgress * 0.65;
     const tiltY = orbitalTime * 0.55 + activeIndex * 0.7;
 
     // 3本の疑似3D軌道リングを描画
     const rings = [
-      { r: baseR * 0.95, phase: 0, speed: 1, alpha: 0.22 },
-      { r: baseR * 0.74, phase: 1.1, speed: -1.35, alpha: 0.16 },
-      { r: baseR * 1.12, phase: 2.2, speed: 0.65, alpha: 0.12 },
+      { r: baseR * 0.96, phase: 0, speed: 1, alpha: 0.34 },
+      { r: baseR * 0.74, phase: 1.1, speed: -1.35, alpha: 0.26 },
+      { r: baseR * 1.14, phase: 2.2, speed: 0.65, alpha: 0.2 },
     ];
 
     for (const ring of rings) {
@@ -385,10 +422,16 @@
       const nx2 = nx0 * Math.cos(angleY) - nz1 * Math.sin(angleY);
       const nz2 = nx0 * Math.sin(angleY) + nz1 * Math.cos(angleY);
       const persp = 320 / (320 + nz2 * 0.45);
-      ctx.globalAlpha = 0.72;
+      const nodeX = cx + nx2 * persp;
+      const nodeY = cy + ny1 * persp;
+      ctx.globalAlpha = 0.24;
       ctx.fillStyle = accent;
       ctx.beginPath();
-      ctx.arc(cx + nx2 * persp, cy + ny1 * persp, 3.5 * persp, 0, Math.PI * 2);
+      ctx.arc(nodeX, nodeY, 8 * persp, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.globalAlpha = 0.85;
+      ctx.beginPath();
+      ctx.arc(nodeX, nodeY, 3.8 * persp, 0, Math.PI * 2);
       ctx.fill();
     }
 
@@ -444,16 +487,20 @@
     stepObserver = new IntersectionObserver(
       (entries) => {
         if (layoutEl.hidden) return;
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            const idx = Number(entry.target.dataset.stepIndex);
-            if (!Number.isNaN(idx) && idx !== activeIndex) {
-              setActiveIndex(idx, true);
-            }
-          }
+        const intersecting = entries.filter((e) => e.isIntersecting);
+        if (intersecting.length === 0) return;
+        const focusY = window.innerHeight * 0.38;
+        intersecting.sort((a, b) => {
+          const ac = a.boundingClientRect.top + a.boundingClientRect.height * 0.5;
+          const bc = b.boundingClientRect.top + b.boundingClientRect.height * 0.5;
+          return Math.abs(ac - focusY) - Math.abs(bc - focusY);
+        });
+        const idx = Number(intersecting[0].target.dataset.stepIndex);
+        if (!Number.isNaN(idx) && idx !== activeIndex) {
+          setActiveIndex(idx, true);
         }
       },
-      { rootMargin: '-32% 0px -48% 0px', threshold: 0.1 }
+      { rootMargin: '-18% 0px -28% 0px', threshold: 0.15 }
     );
 
     stepsEl.querySelectorAll('.spotlight-step').forEach((step) => {
@@ -544,6 +591,10 @@
     if (picks.length > 0) {
       renderPreview(false);
     }
+  });
+
+  window.addEventListener('connpass:filter-changed', (e) => {
+    syncMarqueeActive(e && e.detail ? e.detail.category : '');
   });
 
   if (window.__connpassLoadedDetail) {
