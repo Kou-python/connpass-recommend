@@ -142,20 +142,20 @@ function sortEvents(events) {
   return copy;
 }
 
+function getVisibleEvents() {
+  if (activeCategory === 'all') {
+    return allEvents;
+  }
+  const needle = activeCategory.toLowerCase();
+  return allEvents.filter((e) => {
+    const hay = ((e.title || '') + ' ' + (e.catch || '')).toLowerCase();
+    return hay.includes(needle);
+  });
+}
+
 function renderEvents() {
   const grid = document.getElementById('event-grid');
-
-  let visible;
-  if (activeCategory === 'all') {
-    visible = allEvents;
-  } else {
-    const needle = activeCategory.toLowerCase();
-    visible = allEvents.filter((e) => {
-      const hay = ((e.title || '') + ' ' + (e.catch || '')).toLowerCase();
-      return hay.includes(needle);
-    });
-  }
-
+  const visible = getVisibleEvents();
   const sorted = sortEvents(visible);
 
   if (sorted.length === 0) {
@@ -167,8 +167,9 @@ function renderEvents() {
   const applied = sorted.filter(e => isApplied(e.event_id));
 
   grid.innerHTML = '';
+  let cardIndex = 0;
   for (const event of pending) {
-    grid.appendChild(buildCard(event));
+    grid.appendChild(buildCard(event, cardIndex++));
   }
 
   if (applied.length > 0) {
@@ -177,14 +178,70 @@ function renderEvents() {
     divider.textContent = '── 応募済み ──';
     grid.appendChild(divider);
     for (const event of applied) {
-      grid.appendChild(buildCard(event));
+      grid.appendChild(buildCard(event, cardIndex++));
     }
   }
 }
 
-function buildCard(event) {
+const prefersFineHover = window.matchMedia
+  ? window.matchMedia('(hover: hover) and (pointer: fine)')
+  : { matches: false };
+const prefersReducedMotion = window.matchMedia
+  ? window.matchMedia('(prefers-reduced-motion: reduce)')
+  : { matches: false };
+
+function attachCardTilt(card) {
+  if (!prefersFineHover.matches) return;
+  let rafId = 0;
+  let lastEvent = null;
+
+  card.addEventListener('pointermove', (e) => {
+    if (prefersReducedMotion.matches || card.classList.contains('applied')) return;
+    lastEvent = e;
+    if (rafId) return;
+    rafId = requestAnimationFrame(() => {
+      rafId = 0;
+      if (!lastEvent) return;
+      const rect = card.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const px = Math.min(1, Math.max(0, (lastEvent.clientX - rect.left) / rect.width));
+      const py = Math.min(1, Math.max(0, (lastEvent.clientY - rect.top) / rect.height));
+      const rx = ((0.5 - py) * 9).toFixed(2);
+      const ry = ((px - 0.5) * 11).toFixed(2);
+      card.style.setProperty('--rx', `${rx}deg`);
+      card.style.setProperty('--ry', `${ry}deg`);
+      card.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+      card.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+    });
+  });
+
+  card.addEventListener('pointerleave', () => {
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+    lastEvent = null;
+    card.style.setProperty('--rx', '0deg');
+    card.style.setProperty('--ry', '0deg');
+    card.style.setProperty('--gx', '50%');
+    card.style.setProperty('--gy', '50%');
+  });
+}
+
+function buildThumbMarkup(event) {
+  const initial = escapeHtml((event.title || '?').trim().charAt(0) || '?');
+  if (event.image_url) {
+    return `<img src="${escapeAttr(event.image_url)}" alt="" loading="lazy"
+                 onerror="const s=document.createElement('span');s.textContent=this.dataset.initial;this.replaceWith(s)"
+                 data-initial="${initial}" />`;
+  }
+  return `<span>${initial}</span>`;
+}
+
+function buildCard(event, index = 0) {
   const card = document.createElement('article');
   card.className = 'event-card';
+  card.style.setProperty('--card-index', String(index));
 
   const limit = event.limit == null ? '∞' : event.limit;
   const place = event.place || 'オンライン';
@@ -193,10 +250,7 @@ function buildCard(event) {
     .map((k) => `<span class="event-tag">#${escapeHtml(k)}</span>`)
     .join('');
 
-  const thumb = event.image_url
-    ? `<img src="${escapeAttr(event.image_url)}" alt="" loading="lazy"
-            onerror="this.remove()" />`
-    : `<span>${escapeHtml((event.title || '?').trim().charAt(0))}</span>`;
+  const thumb = buildThumbMarkup(event);
 
   const newBadge = event.is_new === true ? '<span class="badge-new">NEW</span>' : '';
   const appliedNow = isApplied(event.event_id);
@@ -237,6 +291,8 @@ function buildCard(event) {
     toggleApplied(event.event_id);
   });
 
+  attachCardTilt(card);
+
   return card;
 }
 
@@ -251,6 +307,276 @@ function escapeHtml(s) {
 
 function escapeAttr(s) {
   return escapeHtml(s);
+}
+
+function initGacha() {
+  const trigger = document.getElementById('gacha-trigger');
+  const modal = document.getElementById('gacha-modal');
+  const closeBtn = document.getElementById('gacha-close');
+  const reelEl = document.getElementById('gacha-reel');
+  const reelTitleEl = document.getElementById('gacha-reel-title');
+  const resultEl = document.getElementById('gacha-result');
+  const confettiCanvas = document.getElementById('gacha-confetti');
+  const rerollBtn = document.getElementById('gacha-reroll');
+  const detailLink = document.getElementById('gacha-detail-link');
+  const applyBtn = document.getElementById('gacha-apply');
+
+  if (!trigger || !modal) return;
+
+  let currentEvent = null;
+  let lastEventId = null;
+  let spinTimer = null;
+  let confettiRaf = 0;
+
+  function stopConfetti() {
+    if (confettiRaf) {
+      cancelAnimationFrame(confettiRaf);
+      confettiRaf = 0;
+    }
+    if (confettiCanvas) {
+      const ctx = confettiCanvas.getContext('2d');
+      if (ctx) {
+        ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      }
+    }
+  }
+
+  function launchConfetti() {
+    if (!confettiCanvas || prefersReducedMotion.matches) return;
+    const ctx = confettiCanvas.getContext('2d');
+    if (!ctx) return;
+
+    stopConfetti();
+
+    const rect = confettiCanvas.getBoundingClientRect();
+    const w = rect.width || 460;
+    const h = rect.height || 300;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    confettiCanvas.width = Math.round(w * dpr);
+    confettiCanvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const colors = ['#6366f1', '#ec4899', '#f59e0b', '#10b981', '#38bdf8', '#a855f7'];
+    const pieces = Array.from({ length: 48 }, (_, i) => {
+      const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.5;
+      const speed = 3.5 + Math.random() * 5.5;
+      return {
+        x: w * (0.2 + 0.6 * (i / 48)),
+        y: h * 0.35 + (Math.random() - 0.5) * 30,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed - 1.5,
+        w: 6 + Math.random() * 5,
+        h: 4 + Math.random() * 4,
+        rot: Math.random() * Math.PI * 2,
+        vRot: (Math.random() - 0.5) * 0.28,
+        color: colors[i % colors.length],
+        life: 1,
+      };
+    });
+
+    function tick() {
+      ctx.clearRect(0, 0, w, h);
+      let alive = 0;
+      for (const p of pieces) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.22;
+        p.vx *= 0.985;
+        p.rot += p.vRot;
+        p.life -= 0.013;
+        if (p.life > 0 && p.y < h + 20) {
+          alive++;
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, Math.min(1, p.life));
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        }
+      }
+      if (alive > 0 && !modal.hidden) {
+        confettiRaf = requestAnimationFrame(tick);
+      } else {
+        confettiRaf = 0;
+        ctx.clearRect(0, 0, w, h);
+      }
+    }
+
+    confettiRaf = requestAnimationFrame(tick);
+  }
+
+  function setFooterEnabled(enabled) {
+    rerollBtn.disabled = !enabled;
+    applyBtn.disabled = !enabled;
+    if (enabled && currentEvent) {
+      detailLink.href = currentEvent.url || '#';
+      detailLink.removeAttribute('aria-disabled');
+    } else {
+      detailLink.href = '#';
+      detailLink.setAttribute('aria-disabled', 'true');
+    }
+  }
+
+  function updateApplyButton() {
+    if (!currentEvent) return;
+    const appliedNow = isApplied(currentEvent.event_id);
+    applyBtn.textContent = appliedNow ? '✓ 応募済み（取消）' : '申込む →';
+  }
+
+  function renderResult(event, usedAppliedFallback) {
+    currentEvent = event;
+    lastEventId = event.event_id;
+    reelEl.hidden = true;
+    resultEl.hidden = false;
+
+    const limit = event.limit == null ? '∞' : event.limit;
+    const place = event.place || 'オンライン';
+    const tags = (event.matched_keywords || [])
+      .slice(0, 5)
+      .map((k) => `<span class="event-tag">#${escapeHtml(k)}</span>`)
+      .join('');
+
+    const badges = ['<span class="gacha-badge">🎲 本日の運命の1件</span>'];
+    if (event.is_new === true) {
+      badges.push('<span class="badge-new">NEW</span>');
+    }
+    if (event.accepted >= 300) {
+      badges.push('<span class="gacha-badge hot">🔥 大人気</span>');
+    } else if (event.limit != null && event.limit > 0 && event.accepted / event.limit >= 0.85) {
+      badges.push('<span class="gacha-badge hot">⚡ 残席わずか</span>');
+    }
+
+    const fallbackNote = usedAppliedFallback
+      ? '<p class="gacha-note">※ 表示中の未応募イベントがないため、応募済みからピックアップしました</p>'
+      : '';
+
+    const catchHtml = event.catch
+      ? `<p class="gacha-result-catch">${escapeHtml(event.catch)}</p>`
+      : '';
+
+    resultEl.innerHTML = `
+      <div class="gacha-badge-row">${badges.join('')}</div>
+      ${fallbackNote}
+      <div class="gacha-result-thumb">${buildThumbMarkup(event)}</div>
+      <h3 class="gacha-result-title">${escapeHtml(event.title)}</h3>
+      ${catchHtml}
+      <p class="event-meta">
+        <span>${formatDate(event.started_at)}</span>
+        <span>${escapeHtml(place)}</span>
+        <span>👥 ${event.accepted}/${escapeHtml(String(limit))}</span>
+      </p>
+      <div class="event-tags">${tags}</div>
+    `;
+
+    updateApplyButton();
+    setFooterEnabled(true);
+    launchConfetti();
+  }
+
+  function spinGacha() {
+    clearTimeout(spinTimer);
+    stopConfetti();
+
+    const visible = getVisibleEvents();
+    if (visible.length === 0) {
+      currentEvent = null;
+      reelEl.hidden = true;
+      resultEl.hidden = false;
+      resultEl.innerHTML =
+        '<p class="gacha-empty">条件に合うイベントがありません。フィルタを変更して再度お試しください。</p>';
+      setFooterEnabled(false);
+      return;
+    }
+
+    const unapplied = visible.filter((e) => !isApplied(e.event_id));
+    const pool = unapplied.length > 0 ? unapplied : visible;
+    const usedAppliedFallback = unapplied.length === 0;
+
+    const candidates = pool.length > 1 && lastEventId != null
+      ? pool.filter((e) => e.event_id !== lastEventId)
+      : pool;
+    const chosen = candidates[Math.floor(Math.random() * candidates.length)];
+
+    if (prefersReducedMotion.matches || pool.length === 1) {
+      renderResult(chosen, usedAppliedFallback);
+      return;
+    }
+
+    currentEvent = null;
+    resultEl.hidden = true;
+    reelEl.hidden = false;
+    setFooterEnabled(false);
+
+    const delays = [55, 65, 75, 85, 100, 120, 145, 175, 210];
+    let step = 0;
+
+    function nextTick() {
+      if (modal.hidden) return;
+      if (step < delays.length) {
+        const preview = pool[Math.floor(Math.random() * pool.length)];
+        reelTitleEl.textContent = preview.title;
+        const delay = delays[step++];
+        spinTimer = setTimeout(nextTick, delay);
+      } else {
+        renderResult(chosen, usedAppliedFallback);
+      }
+    }
+
+    nextTick();
+  }
+
+  function openModal() {
+    modal.hidden = false;
+    closeBtn.focus();
+    spinGacha();
+  }
+
+  function closeModal() {
+    clearTimeout(spinTimer);
+    stopConfetti();
+    modal.hidden = true;
+    trigger.focus();
+  }
+
+  trigger.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  rerollBtn.addEventListener('click', spinGacha);
+
+  applyBtn.addEventListener('click', () => {
+    if (!currentEvent) return;
+    if (!isApplied(currentEvent.event_id)) {
+      window.open(currentEvent.join_url, '_blank', 'noopener,noreferrer');
+    }
+    toggleApplied(currentEvent.event_id);
+    updateApplyButton();
+  });
+
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (modal.hidden) return;
+    if (e.key === 'Escape') {
+      closeModal();
+      return;
+    }
+    if (e.key !== 'Tab') return;
+    const focusable = [...modal.querySelectorAll(
+      'button:not(:disabled), a[href]:not([aria-disabled="true"])'
+    )].filter((el) => el.offsetParent !== null);
+    if (focusable.length === 0) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
 }
 
 async function init() {
@@ -297,6 +623,7 @@ async function init() {
 
   renderFilters(trendChipTerms);
   renderEvents();
+  initGacha();
 }
 
 init();

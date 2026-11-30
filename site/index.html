@@ -38,6 +38,10 @@
       <option value="popular">人気順</option>
       <option value="new">新しい順</option>
     </select>
+    <button id="gacha-trigger" class="gacha-trigger-btn" type="button">
+      <span class="gacha-dice" aria-hidden="true">🎲</span>
+      <span>運命の1件を引く</span>
+    </button>
   </div>
 
   <main>
@@ -86,6 +90,29 @@
         <button id="settings-dispatch" class="btn-secondary">今すぐ更新</button>
       </div>
       <p id="settings-status" class="settings-status" aria-live="polite" hidden></p>
+    </div>
+  </div>
+
+  <!-- 勉強会ガチャモーダル -->
+  <div id="gacha-modal" class="modal-overlay gacha-overlay" hidden>
+    <div class="modal gacha-modal" role="dialog" aria-modal="true" aria-labelledby="gacha-modal-title">
+      <div class="modal-header">
+        <h2 id="gacha-modal-title">🎲 本日の運命の勉強会</h2>
+        <button id="gacha-close" class="modal-close" aria-label="閉じる">✕</button>
+      </div>
+      <div class="modal-body gacha-body">
+        <div id="gacha-reel" class="gacha-reel" hidden>
+          <p class="gacha-reel-label">抽選中...</p>
+          <div id="gacha-reel-title" class="gacha-reel-title"></div>
+        </div>
+        <div id="gacha-result" class="gacha-result" hidden></div>
+        <canvas id="gacha-confetti" class="gacha-confetti" aria-hidden="true"></canvas>
+      </div>
+      <div class="modal-footer gacha-footer">
+        <button id="gacha-reroll" class="btn-secondary" type="button">🎲 もう1回引く</button>
+        <a id="gacha-detail-link" class="btn-secondary gacha-link-btn" href="#" target="_blank" rel="noopener">詳細を見る</a>
+        <button id="gacha-apply" class="btn-primary" type="button">申込む →</button>
+      </div>
     </div>
   </div>
 
