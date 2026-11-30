@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T02:04:54+09:00",
+  "updated_at": "2026-11-30T11:41:29+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 234
+      "count": 237
     },
     {
       "term": "AWS",
@@ -19,7 +19,7 @@
     },
     {
       "term": "エージェント",
-      "count": 19
+      "count": 20
     },
     {
       "term": "Claude",
@@ -70,11 +70,11 @@
       "count": 7
     },
     {
-      "term": "Azure",
-      "count": 6
+      "term": "UX",
+      "count": 7
     },
     {
-      "term": "UX",
+      "term": "Azure",
       "count": 6
     },
     {
