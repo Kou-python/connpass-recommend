@@ -76,7 +76,7 @@ function getRelatedTerms(coocMap, term, limit = 3) {
     .map(([name]) => name);
 }
 
-function renderTrends(trends, coocMap, query = '') {
+function renderTrends(trends, coocMap, query = '', animate = true) {
   const list = document.getElementById('trends-list');
   if (!list) return;
 
@@ -101,8 +101,10 @@ function renderTrends(trends, coocMap, query = '') {
 
   filtered.forEach((t, idx) => {
     const a = document.createElement('a');
-    a.className = 'trend-row trend-row-animated';
-    a.style.setProperty('--row-index', String(idx));
+    a.className = animate ? 'trend-row trend-row-animated' : 'trend-row';
+    if (animate) {
+      a.style.setProperty('--row-index', String(idx));
+    }
     a.href = `index.html?tag=${encodeURIComponent(t.term)}`;
     const pct = Math.max(3, Math.round((t.count / max) * 100));
     const rankLabel = medals[t.rank] || `${t.rank}.`;
@@ -227,59 +229,14 @@ function initConstellation(trends, coocMap) {
     : { matches: false };
 
   const PALETTE = ['#6366f1', '#ec4899', '#0ea5e9', '#10b981', '#f59e0b', '#a855f7'];
-  const topNodes = trends.slice(0, 26);
-  const maxCount = topNodes[0].count || 1;
-
-  // フィボナッチ螺旋風初期配置 + 3D深度 z（1位を中心に配置）
-  const nodes = topNodes.map((t, i) => {
-    const angle = i * 2.399963; // golden angle
-    const dist = i === 0 ? 0 : 0.16 + 0.28 * Math.sqrt(i / Math.max(1, topNodes.length - 1));
-    const z = i === 0 ? 0.15 : ((i % 5) - 2) * 0.22;
-    const radius = 10 + Math.sqrt(t.count / maxCount) * 20;
-    return {
-      term: t.term,
-      count: t.count,
-      baseX: 0.5 + Math.cos(angle) * dist,
-      baseY: 0.5 + Math.sin(angle) * dist * 0.82,
-      z,
-      radius,
-      color: PALETTE[i % PALETTE.length],
-      phase: i * 0.7,
-      sx: 0,
-      sy: 0,
-      sr: radius,
-      related: getRelatedTerms(coocMap, t.term, 4),
-    };
-  });
-
-  const nodeByTerm = new Map(nodes.map((n) => [n.term, n]));
-  const edges = [];
-  const edgeKeys = new Set();
-
-  for (const node of nodes) {
-    const neighbors = coocMap.get(node.term);
-    if (neighbors && neighbors.size > 0) {
-      const topEdges = [...neighbors.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3);
-      for (const [otherTerm, weight] of topEdges) {
-        if (!nodeByTerm.has(otherTerm)) continue;
-        const pairKey = [node.term, otherTerm].sort().join('\0');
-        if (edgeKeys.has(pairKey)) continue;
-        edgeKeys.add(pairKey);
-        edges.push({ a: node, b: nodeByTerm.get(otherTerm), weight });
-      }
-    }
-  }
-
-  // 共起データが乏しい場合のフォールバック星座リンク
-  if (edges.length < 4 && nodes.length > 1) {
-    for (let i = 0; i < nodes.length - 1; i++) {
-      edges.push({ a: nodes[i], b: nodes[i + 1], weight: 1 });
-    }
-  }
+  const allTopNodes = trends.slice(0, 26);
+  const maxCount = allTopNodes[0].count || 1;
 
   let W = 680;
   let H = 360;
   let dpr = 1;
+  let nodes = [];
+  let edges = [];
   let pointerX = 0.5;
   let pointerY = 0.5;
   let pointerActive = false;
@@ -307,6 +264,116 @@ function initConstellation(trends, coocMap) {
     };
   }
 
+  function estimateLabelHalfWidth(term) {
+    let units = 0;
+    for (const ch of String(term)) {
+      units += ch.charCodeAt(0) > 0xff ? 1.05 : 0.6;
+    }
+    return Math.max(18, Math.ceil(units * 5.8) + 6);
+  }
+
+  function layoutNodes() {
+    const isCompact = W < 560;
+    const countLimit = isCompact ? 14 : 26;
+    const subset = allTopNodes.slice(0, countLimit);
+    const radiusScale = isCompact ? Math.max(0.68, Math.min(0.84, W / 460)) : 1;
+
+    nodes = subset.map((t, i) => {
+      const angle = i * 2.399963; // golden angle
+      const dist = i === 0
+        ? 0
+        : (isCompact ? 0.19 : 0.16) + (isCompact ? 0.23 : 0.28) * Math.sqrt(i / Math.max(1, subset.length - 1));
+      const z = i === 0 ? 0.15 : ((i % 5) - 2) * 0.22;
+      const radius = (10 + Math.sqrt(t.count / maxCount) * 20) * radiusScale;
+      const depthScale = 1 + z * 0.25;
+      const sr = radius * depthScale;
+      const padX = Math.min(W * 0.24, Math.max(sr + 8, estimateLabelHalfWidth(t.term)));
+      const topPad = sr + 10;
+      const bottomPad = sr + 22;
+      const cx = Math.min(W - padX, Math.max(padX, (0.5 + Math.cos(angle) * dist) * W));
+      const cy = Math.min(H - bottomPad, Math.max(topPad, (0.5 + Math.sin(angle) * dist * 0.82) * H));
+
+      return {
+        term: t.term,
+        count: t.count,
+        x: cx,
+        y: cy,
+        z,
+        radius,
+        color: PALETTE[i % PALETTE.length],
+        phase: i * 0.7,
+        sx: cx,
+        sy: cy,
+        sr,
+        padX,
+        topPad,
+        bottomPad,
+        related: getRelatedTerms(coocMap, t.term, 4),
+      };
+    });
+
+    // 衝突回避リラクゼーション（星とラベルの重なり・見切れを防ぐ）
+    for (let iter = 0; iter < 28; iter++) {
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          const a = nodes[i];
+          const b = nodes[j];
+          const dx = b.x - a.x;
+          const dy = b.y - a.y;
+          const dist = Math.hypot(dx, dy) || 0.01;
+          const minDist = a.sr + b.sr + (isCompact ? 16 : 18);
+          if (dist < minDist) {
+            const push = (minDist - dist) * 0.52;
+            const ux = dx / dist;
+            const uy = dy / dist;
+            if (i === 0) {
+              b.x += ux * push * 1.4;
+              b.y += uy * push * 1.4;
+            } else {
+              a.x -= ux * push * 0.5;
+              a.y -= uy * push * 0.5;
+              b.x += ux * push * 0.5;
+              b.y += uy * push * 0.5;
+            }
+          }
+        }
+      }
+      for (const n of nodes) {
+        n.x = Math.min(W - n.padX, Math.max(n.padX, n.x));
+        n.y = Math.min(H - n.bottomPad, Math.max(n.topPad, n.y));
+      }
+    }
+
+    const nodeByTerm = new Map(nodes.map((n) => [n.term, n]));
+    edges = [];
+    const edgeKeys = new Set();
+
+    for (const node of nodes) {
+      const neighbors = coocMap.get(node.term);
+      if (neighbors && neighbors.size > 0) {
+        const topEdges = [...neighbors.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3);
+        for (const [otherTerm, weight] of topEdges) {
+          if (!nodeByTerm.has(otherTerm)) continue;
+          const pairKey = [node.term, otherTerm].sort().join('\0');
+          if (edgeKeys.has(pairKey)) continue;
+          edgeKeys.add(pairKey);
+          edges.push({ a: node, b: nodeByTerm.get(otherTerm), weight });
+        }
+      }
+    }
+
+    // 共起データが乏しい場合のフォールバック星座リンク
+    if (edges.length < 4 && nodes.length > 1) {
+      for (let i = 0; i < nodes.length - 1; i++) {
+        edges.push({ a: nodes[i], b: nodes[i + 1], weight: 1 });
+      }
+    }
+
+    if (hoveredNode) {
+      hoveredNode = nodeByTerm.get(hoveredNode.term) || null;
+    }
+  }
+
   function resize() {
     const rect = stage.getBoundingClientRect();
     W = Math.max(280, rect.width || 680);
@@ -315,6 +382,7 @@ function initConstellation(trends, coocMap) {
     canvas.width = Math.round(W * dpr);
     canvas.height = Math.round(H * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    layoutNodes();
   }
 
   readTheme();
@@ -330,10 +398,17 @@ function initConstellation(trends, coocMap) {
     });
   }
 
-  window.addEventListener('resize', () => {
-    resize();
-    if (prefersReducedMotion.matches) drawFrame(0);
-  });
+  if (typeof ResizeObserver === 'function') {
+    new ResizeObserver(() => {
+      resize();
+      if (prefersReducedMotion.matches) drawFrame(0);
+    }).observe(stage);
+  } else {
+    window.addEventListener('resize', () => {
+      resize();
+      if (prefersReducedMotion.matches) drawFrame(0);
+    });
+  }
 
   function updateTooltip() {
     if (!tooltip) return;
@@ -351,8 +426,12 @@ function initConstellation(trends, coocMap) {
       <span class="constellation-tip-rel">${escapeHtml(rel)}</span>
     `;
     tooltip.hidden = false;
-    const tx = Math.min(W - 190, Math.max(12, hoveredNode.sx + 16));
-    const ty = Math.min(H - 80, Math.max(12, hoveredNode.sy - 20));
+    const tipW = tooltip.offsetWidth || 200;
+    const tipH = tooltip.offsetHeight || 72;
+    const preferRight = hoveredNode.sx + 16 + tipW <= W - 8;
+    const rawX = preferRight ? hoveredNode.sx + 16 : hoveredNode.sx - tipW - 16;
+    const tx = Math.min(Math.max(8, W - tipW - 8), Math.max(8, rawX));
+    const ty = Math.min(Math.max(8, H - tipH - 8), Math.max(8, hoveredNode.sy - 20));
     tooltip.style.left = `${tx}px`;
     tooltip.style.top = `${ty}px`;
   }
@@ -429,11 +508,11 @@ function initConstellation(trends, coocMap) {
     const q = filterQuery.trim().toLowerCase();
 
     for (const n of nodes) {
-      const driftX = prefersReducedMotion.matches ? 0 : Math.cos(tTime * 0.7 + n.phase) * 7;
-      const driftY = prefersReducedMotion.matches ? 0 : Math.sin(tTime * 0.85 + n.phase) * 5;
+      const driftX = prefersReducedMotion.matches ? 0 : Math.cos(tTime * 0.7 + n.phase) * 5;
+      const driftY = prefersReducedMotion.matches ? 0 : Math.sin(tTime * 0.85 + n.phase) * 4;
       const depthScale = 1 + n.z * 0.25;
-      n.sx = n.baseX * W + driftX + parallaxX * n.z;
-      n.sy = n.baseY * H + driftY + parallaxY * n.z;
+      n.sx = Math.min(W - n.padX, Math.max(n.padX, n.x + driftX + parallaxX * n.z));
+      n.sy = Math.min(H - n.bottomPad, Math.max(n.topPad, n.y + driftY + parallaxY * n.z));
       n.sr = n.radius * depthScale;
     }
 
@@ -587,7 +666,7 @@ async function init() {
   if (searchInput) {
     searchInput.addEventListener('input', () => {
       const q = searchInput.value;
-      renderTrends(trends, coocMap, q);
+      renderTrends(trends, coocMap, q, false);
       if (constellation) constellation.setQuery(q);
     });
   }

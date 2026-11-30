@@ -614,6 +614,9 @@ body {
   width: var(--bar-pct, 0%);
   border-radius: 4px;
   background: linear-gradient(90deg, var(--accent), #a855f7);
+}
+
+.trend-row-animated .trend-bar > span {
   animation: trendBarGrow 0.65s cubic-bezier(0.22, 1, 0.36, 1) backwards;
   animation-delay: calc(min(var(--row-index, 0), 15) * 28ms + 80ms);
 }
