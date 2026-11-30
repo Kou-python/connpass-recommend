@@ -61,6 +61,9 @@ function toggleApplied(eventId) {
   }
   persistOverrides();
   renderEvents();
+  window.dispatchEvent(new CustomEvent('connpass:applied-changed', {
+    detail: { eventId, applied: isApplied(eventId) },
+  }));
 }
 
 function formatDate(isoString) {
@@ -297,6 +300,10 @@ async function init() {
 
   renderFilters(trendChipTerms);
   renderEvents();
+
+  const loadedDetail = { events: allEvents, trends };
+  window.__connpassLoadedDetail = loadedDetail;
+  window.dispatchEvent(new CustomEvent('connpass:loaded', { detail: loadedDetail }));
 }
 
 init();

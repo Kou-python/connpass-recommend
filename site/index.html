@@ -28,6 +28,13 @@
     <p class="updated">最終更新: <span id="updated-at">読み込み中...</span></p>
   </header>
 
+  <section id="trend-marquee" class="trend-marquee" aria-label="トレンド速報ティッカー" hidden>
+    <span class="marquee-badge">TRENDS</span>
+    <div class="marquee-viewport">
+      <div id="marquee-track" class="marquee-track"></div>
+    </div>
+  </section>
+
   <nav class="filters" id="filters" aria-label="トレンドフィルタ">
     <!-- カテゴリチップは app.js が動的生成 -->
   </nav>
@@ -41,6 +48,27 @@
   </div>
 
   <main>
+    <section id="spotlight-section" class="spotlight-section" aria-label="今週の注目ピックアップ" hidden>
+      <div class="spotlight-header">
+        <div>
+          <h2 class="spotlight-heading">✨ 今週の注目ピックアップ</h2>
+          <p class="spotlight-sub">スクロールに合わせて注目の勉強会が切り替わります</p>
+        </div>
+        <button id="spotlight-toggle" class="spotlight-toggle-btn" type="button" aria-expanded="true">
+          折りたたむ
+        </button>
+      </div>
+      <div id="spotlight-layout" class="spotlight-layout">
+        <div class="spotlight-stage-col">
+          <div class="spotlight-stage" id="spotlight-stage">
+            <canvas id="spotlight-canvas" class="spotlight-canvas" aria-hidden="true"></canvas>
+            <div id="spotlight-preview" class="spotlight-preview"></div>
+          </div>
+        </div>
+        <div id="spotlight-steps" class="spotlight-steps"></div>
+      </div>
+    </section>
+
     <section id="event-grid" class="event-grid" aria-live="polite">
       <p class="status">イベントを読み込んでいます...</p>
     </section>
@@ -91,6 +119,7 @@
 
   <script src="settings.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="spotlight.js" defer></script>
   <canvas id="cursor-fx" aria-hidden="true"></canvas>
   <script src="cursor-fx.js" defer></script>
 </body>
