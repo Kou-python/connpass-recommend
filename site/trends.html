@@ -27,9 +27,39 @@
     <p class="updated">最終更新: <span id="updated-at">読み込み中...</span></p>
   </header>
 
-  <main>
-    <section id="trends-list" class="trends-list" aria-live="polite">
-      <p class="status">トレンドを読み込んでいます...</p>
+  <main class="trends-main">
+    <section id="constellation-section" class="constellation-section" aria-label="トレンド星座マップ">
+      <div class="constellation-header">
+        <div>
+          <h2 class="constellation-title">🌌 トレンド星座マップ</h2>
+          <p class="constellation-sub">関連キーワードが線で繋がります。星にカーソルを合わせるかクリックでイベント一覧へ</p>
+        </div>
+        <div class="constellation-controls">
+          <input id="trend-search" type="search" class="trend-search-input"
+                 placeholder="キーワード絞り込み（例: AI, Go）" aria-label="トレンドキーワード検索" />
+        </div>
+      </div>
+      <div id="constellation-stage" class="constellation-stage">
+        <canvas id="constellation-canvas" class="constellation-canvas" aria-label="トレンドワードの共起関係マップ"></canvas>
+        <div id="constellation-tooltip" class="constellation-tooltip" hidden></div>
+        <span class="constellation-hint">ドラッグ不要・マウスで立体視 / クリックで絞り込み</span>
+      </div>
+    </section>
+
+    <section id="schedule-heatmap" class="heatmap-section" aria-label="開催スケジュールヒートマップ" hidden>
+      <div class="heatmap-header">
+        <h2 class="constellation-title">📅 開催日ヒートマップ</h2>
+        <p id="heatmap-summary" class="constellation-sub"></p>
+      </div>
+      <div id="heatmap-grid" class="heatmap-grid"></div>
+      <div id="heatmap-detail" class="heatmap-detail" hidden></div>
+    </section>
+
+    <section class="trends-ranking-section" aria-label="トレンドランキング">
+      <h2 class="constellation-title trends-ranking-heading">📊 話題度ランキング</h2>
+      <div id="trends-list" class="trends-list" aria-live="polite">
+        <p class="status">トレンドを読み込んでいます...</p>
+      </div>
     </section>
   </main>
 
