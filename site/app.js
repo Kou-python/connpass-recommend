@@ -327,6 +327,7 @@ function initGacha() {
   let lastEventId = null;
   let spinTimer = null;
   let confettiRaf = 0;
+  let pendingFocusReroll = false;
 
   function stopConfetti() {
     if (confettiRaf) {
@@ -349,8 +350,8 @@ function initGacha() {
     stopConfetti();
 
     const rect = confettiCanvas.getBoundingClientRect();
-    const w = rect.width || 460;
-    const h = rect.height || 300;
+    const w = confettiCanvas.offsetWidth || rect.width || 460;
+    const h = confettiCanvas.offsetHeight || rect.height || 300;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     confettiCanvas.width = Math.round(w * dpr);
     confettiCanvas.height = Math.round(h * dpr);
@@ -471,6 +472,12 @@ function initGacha() {
 
     updateApplyButton();
     setFooterEnabled(true);
+    if (pendingFocusReroll) {
+      pendingFocusReroll = false;
+      if (document.activeElement === closeBtn || !modal.contains(document.activeElement)) {
+        rerollBtn.focus();
+      }
+    }
     launchConfetti();
   }
 
@@ -478,14 +485,17 @@ function initGacha() {
     clearTimeout(spinTimer);
     stopConfetti();
 
+    const wasRerollFocused = document.activeElement === rerollBtn;
     const visible = getVisibleEvents();
     if (visible.length === 0) {
+      pendingFocusReroll = false;
       currentEvent = null;
       reelEl.hidden = true;
       resultEl.hidden = false;
       resultEl.innerHTML =
         '<p class="gacha-empty">条件に合うイベントがありません。フィルタを変更して再度お試しください。</p>';
       setFooterEnabled(false);
+      if (wasRerollFocused) closeBtn.focus();
       return;
     }
 
@@ -499,13 +509,18 @@ function initGacha() {
     const chosen = candidates[Math.floor(Math.random() * candidates.length)];
 
     if (prefersReducedMotion.matches || pool.length === 1) {
+      pendingFocusReroll = wasRerollFocused;
       renderResult(chosen, usedAppliedFallback);
       return;
     }
 
+    pendingFocusReroll = wasRerollFocused;
     currentEvent = null;
     resultEl.hidden = true;
     reelEl.hidden = false;
+    if (wasRerollFocused) {
+      closeBtn.focus();
+    }
     setFooterEnabled(false);
 
     const delays = [55, 65, 75, 85, 100, 120, 145, 175, 210];
@@ -569,7 +584,10 @@ function initGacha() {
     if (focusable.length === 0) return;
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
-    if (e.shiftKey && document.activeElement === first) {
+    if (!modal.contains(document.activeElement)) {
+      e.preventDefault();
+      (e.shiftKey ? last : first).focus();
+    } else if (e.shiftKey && document.activeElement === first) {
       e.preventDefault();
       last.focus();
     } else if (!e.shiftKey && document.activeElement === last) {

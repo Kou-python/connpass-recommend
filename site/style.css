@@ -101,8 +101,7 @@ body {
   border: 1px solid var(--border);
   border-radius: 10px;
   overflow: hidden;
-  transform-style: preserve-3d;
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
   animation: cardStaggerIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) backwards;
   animation-delay: calc(min(var(--card-index, 0), 12) * 35ms);
 }
@@ -115,11 +114,19 @@ body {
   opacity: 0;
   background: radial-gradient(
     circle 220px at var(--gx, 50%) var(--gy, 50%),
-    rgba(255, 255, 255, 0.14),
+    rgba(99, 102, 241, 0.1),
     transparent 70%
   );
   transition: opacity 0.2s ease;
   z-index: 2;
+}
+
+[data-theme="dark"] .event-card::after {
+  background: radial-gradient(
+    circle 220px at var(--gx, 50%) var(--gy, 50%),
+    rgba(255, 255, 255, 0.14),
+    transparent 70%
+  );
 }
 
 @keyframes cardStaggerIn {
@@ -136,6 +143,7 @@ body {
 @media (hover: hover) and (pointer: fine) {
   .event-card:not(.applied):hover {
     transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-3px);
+    transition: transform 0.06s linear, box-shadow 0.2s ease, border-color 0.2s ease;
     border-color: var(--accent);
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
   }
