@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T11:41:29+09:00",
+  "updated_at": "2026-12-01T18:55:03+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 237
+      "count": 252
     },
     {
       "term": "AWS",
-      "count": 60
+      "count": 61
     },
     {
       "term": "セキュリティ",
@@ -19,30 +19,38 @@
     },
     {
       "term": "エージェント",
-      "count": 20
-    },
-    {
-      "term": "Claude",
-      "count": 15
+      "count": 21
     },
     {
       "term": "Web",
-      "count": 15
+      "count": 16
+    },
+    {
+      "term": "Claude",
+      "count": 14
     },
     {
       "term": "生成AI",
       "count": 14
     },
     {
-      "term": "Python",
-      "count": 11
+      "term": "Copilot",
+      "count": 12
     },
     {
       "term": "LLM",
-      "count": 10
+      "count": 12
+    },
+    {
+      "term": "Python",
+      "count": 12
     },
     {
       "term": "Ruby",
+      "count": 10
+    },
+    {
+      "term": "テスト",
       "count": 10
     },
     {
@@ -50,47 +58,35 @@
       "count": 10
     },
     {
-      "term": "Copilot",
-      "count": 9
+      "term": "RAG",
+      "count": 8
     },
     {
-      "term": "テスト",
-      "count": 9
+      "term": "UX",
+      "count": 8
     },
     {
       "term": "脆弱性",
-      "count": 9
-    },
-    {
-      "term": "RAG",
-      "count": 7
+      "count": 8
     },
     {
       "term": "SRE",
       "count": 7
     },
     {
-      "term": "UX",
-      "count": 7
-    },
-    {
-      "term": "Azure",
-      "count": 6
-    },
-    {
-      "term": "Java",
-      "count": 5
-    },
-    {
       "term": "MCP",
       "count": 5
     },
     {
-      "term": "フロントエンド",
-      "count": 5
+      "term": "Azure",
+      "count": 4
     },
     {
-      "term": "QA",
+      "term": "Java",
+      "count": 4
+    },
+    {
+      "term": "フロントエンド",
       "count": 4
     },
     {
@@ -98,15 +94,11 @@
       "count": 3
     },
     {
-      "term": "DevOps",
-      "count": 3
-    },
-    {
       "term": "Kubernetes",
       "count": 3
     },
     {
-      "term": "データ基盤",
+      "term": "QA",
       "count": 3
     },
     {
@@ -114,8 +106,16 @@
       "count": 2
     },
     {
-      "term": "Codex",
+      "term": "DevOps",
       "count": 2
+    },
+    {
+      "term": "データ基盤",
+      "count": 2
+    },
+    {
+      "term": "Codex",
+      "count": 1
     },
     {
       "term": "Docker",
@@ -123,10 +123,6 @@
     },
     {
       "term": "GCP",
-      "count": 1
-    },
-    {
-      "term": "Gemini",
       "count": 1
     },
     {
