@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T01:48:12+09:00",
+  "updated_at": "2026-12-04T06:04:01+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 238
+      "count": 237
     },
     {
       "term": "AWS",
-      "count": 59
+      "count": 58
     },
     {
       "term": "セキュリティ",
@@ -15,23 +15,19 @@
     },
     {
       "term": "Go",
-      "count": 25
+      "count": 31
     },
     {
       "term": "エージェント",
-      "count": 20
+      "count": 18
     },
     {
       "term": "Web",
-      "count": 15
+      "count": 14
     },
     {
       "term": "生成AI",
       "count": 13
-    },
-    {
-      "term": "Claude",
-      "count": 12
     },
     {
       "term": "LLM",
@@ -39,11 +35,11 @@
     },
     {
       "term": "Python",
-      "count": 12
+      "count": 11
     },
     {
-      "term": "Copilot",
-      "count": 11
+      "term": "Claude",
+      "count": 10
     },
     {
       "term": "Ruby",
@@ -54,7 +50,11 @@
       "count": 10
     },
     {
-      "term": "脆弱性",
+      "term": "Copilot",
+      "count": 9
+    },
+    {
+      "term": "テスト",
       "count": 9
     },
     {
@@ -62,20 +62,16 @@
       "count": 8
     },
     {
-      "term": "テスト",
+      "term": "脆弱性",
       "count": 8
-    },
-    {
-      "term": "SRE",
-      "count": 7
     },
     {
       "term": "MCP",
       "count": 6
     },
     {
-      "term": "RAG",
-      "count": 5
+      "term": "SRE",
+      "count": 6
     },
     {
       "term": "フロントエンド",
@@ -86,11 +82,19 @@
       "count": 4
     },
     {
+      "term": "Databricks",
+      "count": 4
+    },
+    {
       "term": "Java",
       "count": 4
     },
     {
-      "term": "Databricks",
+      "term": "RAG",
+      "count": 4
+    },
+    {
+      "term": "ChatGPT",
       "count": 3
     },
     {
@@ -98,7 +102,7 @@
       "count": 3
     },
     {
-      "term": "ChatGPT",
+      "term": "Codex",
       "count": 2
     },
     {
@@ -116,14 +120,6 @@
     {
       "term": "プロンプト",
       "count": 2
-    },
-    {
-      "term": "Codex",
-      "count": 1
-    },
-    {
-      "term": "Docker",
-      "count": 1
     },
     {
       "term": "GCP",
