@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-04T19:42:32+09:00",
+  "updated_at": "2026-12-05T11:57:35+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 243
+      "count": 233
     },
     {
       "term": "AWS",
-      "count": 60
+      "count": 59
     },
     {
       "term": "セキュリティ",
-      "count": 35
+      "count": 31
     },
     {
       "term": "Go",
-      "count": 27
+      "count": 26
     },
     {
       "term": "エージェント",
-      "count": 18
+      "count": 17
     },
     {
       "term": "Web",
       "count": 14
     },
     {
-      "term": "生成AI",
-      "count": 13
-    },
-    {
-      "term": "LLM",
-      "count": 12
-    },
-    {
-      "term": "Python",
-      "count": 12
-    },
-    {
       "term": "Claude",
       "count": 11
     },
     {
-      "term": "デザイン",
+      "term": "LLM",
       "count": 11
+    },
+    {
+      "term": "Python",
+      "count": 11
+    },
+    {
+      "term": "生成AI",
+      "count": 11
+    },
+    {
+      "term": "Copilot",
+      "count": 10
     },
     {
       "term": "Ruby",
@@ -54,16 +54,12 @@
       "count": 10
     },
     {
-      "term": "Copilot",
-      "count": 9
+      "term": "デザイン",
+      "count": 10
     },
     {
       "term": "UX",
       "count": 9
-    },
-    {
-      "term": "脆弱性",
-      "count": 8
     },
     {
       "term": "MCP",
@@ -75,6 +71,10 @@
     },
     {
       "term": "フロントエンド",
+      "count": 6
+    },
+    {
+      "term": "脆弱性",
       "count": 6
     },
     {
@@ -98,10 +98,6 @@
       "count": 3
     },
     {
-      "term": "Kubernetes",
-      "count": 3
-    },
-    {
       "term": "QA",
       "count": 3
     },
@@ -114,16 +110,16 @@
       "count": 2
     },
     {
+      "term": "Kubernetes",
+      "count": 2
+    },
+    {
       "term": "データ基盤",
       "count": 2
     },
     {
       "term": "プロンプト",
       "count": 2
-    },
-    {
-      "term": "GCP",
-      "count": 1
     },
     {
       "term": "Iceberg",
