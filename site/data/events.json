@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:57:35+09:00",
+  "updated_at": "2026-12-06T11:20:06+09:00",
   "events": [
     {
       "event_id": 411304,
@@ -7,7 +7,7 @@
       "catch": "AIが変えた攻防の現在地と、この先への備え",
       "started_at": "2026-12-07T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 861,
+      "accepted": 875,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -29,7 +29,7 @@
       "catch": "今年はAIのニュースが非常に多いです",
       "started_at": "2026-12-15T19:00:00+09:00",
       "place": "オンライン",
-      "accepted": 649,
+      "accepted": 654,
       "limit": 1000,
       "matched_keywords": [
         "AI",
@@ -50,7 +50,7 @@
       "catch": "AI駆動開発の品質確保への知見を共有する勉強会（第1回目）です！！",
       "started_at": "2026-12-08T19:00:00+09:00",
       "place": "TISI豊洲オフィス",
-      "accepted": 509,
+      "accepted": 524,
       "limit": 590,
       "matched_keywords": [
         "AI",
@@ -66,34 +66,12 @@
       "is_new": false
     },
     {
-      "event_id": 400397,
-      "title": "ソフトウェアテスト自動化カンファレンス2026",
-      "catch": "",
-      "started_at": "2026-12-12T12:50:00+09:00",
-      "place": "世界中",
-      "accepted": 346,
-      "limit": 520,
-      "matched_keywords": [
-        "AI",
-        "Claude",
-        "生成AI",
-        "エージェント"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://testautomationresearch.connpass.com/event/400397/",
-      "join_url": "https://testautomationresearch.connpass.com/event/400397/join/",
-      "image_url": "https://media.connpass.com/thumbs/65/2b/652b3fd5d3822e7cea8d318e7c4d5bab.png",
-      "is_new": false
-    },
-    {
       "event_id": 413315,
       "title": "作るのはAI、仕組みは人 〜yomiyasuから学ぶ、ループとハーネスの設計〜",
       "catch": "",
       "started_at": "2026-12-16T12:00:00+09:00",
       "place": "Forkwell イベント視聴ページ",
-      "accepted": 340,
+      "accepted": 351,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -111,12 +89,34 @@
       "is_new": false
     },
     {
+      "event_id": 400397,
+      "title": "ソフトウェアテスト自動化カンファレンス2026",
+      "catch": "",
+      "started_at": "2026-12-12T12:50:00+09:00",
+      "place": "世界中",
+      "accepted": 349,
+      "limit": 520,
+      "matched_keywords": [
+        "AI",
+        "Claude",
+        "生成AI",
+        "エージェント"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://testautomationresearch.connpass.com/event/400397/",
+      "join_url": "https://testautomationresearch.connpass.com/event/400397/join/",
+      "image_url": "https://media.connpass.com/thumbs/65/2b/652b3fd5d3822e7cea8d318e7c4d5bab.png",
+      "is_new": false
+    },
+    {
       "event_id": 401200,
       "title": "JAWS-UG Presents - AI Builders Day 2026",
       "catch": "AWSでAIエージェントを作る日本のビルダーたちを盛り上げる、 国内最大規模の開発者向けイベント！",
       "started_at": "2026-12-19T12:30:00+09:00",
       "place": "麻布台ヒルズ森JPタワー 35階",
-      "accepted": 320,
+      "accepted": 321,
       "limit": 515,
       "matched_keywords": [
         "AI",
@@ -144,11 +144,10 @@
       "catch": "",
       "started_at": "2026-12-08T12:00:00+09:00",
       "place": "Abema Towers",
-      "accepted": 281,
+      "accepted": 288,
       "limit": 1220,
       "matched_keywords": [
         "AI",
-        "RAG",
         "エージェント"
       ],
       "matched_categories": [
@@ -165,7 +164,7 @@
       "catch": "",
       "started_at": "2026-12-15T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 264,
+      "accepted": 277,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -187,7 +186,7 @@
       "catch": "",
       "started_at": "2026-12-18T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 249,
+      "accepted": 258,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -211,7 +210,7 @@
       "catch": "",
       "started_at": "2026-12-17T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 205,
+      "accepted": 208,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -235,7 +234,7 @@
       "catch": "G検定・E資格の合格者の交流イベント。過去・直近の試験に合格した方はどなたでも参加いただけます！",
       "started_at": "2026-12-07T20:00:00+09:00",
       "place": "オンライン",
-      "accepted": 204,
+      "accepted": 206,
       "limit": 240,
       "matched_keywords": [
         "AI"
@@ -254,7 +253,7 @@
       "catch": "Devin誕生 2周年記念パーティ！！  2歳になった「AIエンジニア」はまだまだ進化中！",
       "started_at": "2026-12-09T19:20:00+09:00",
       "place": "株式会社メルカリ",
-      "accepted": 199,
+      "accepted": 203,
       "limit": 652,
       "matched_keywords": [
         "AI",
@@ -276,7 +275,7 @@
       "catch": "",
       "started_at": "2026-12-09T19:00:00+09:00",
       "place": "オンライン",
-      "accepted": 188,
+      "accepted": 191,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -300,7 +299,7 @@
       "catch": "PM × SE Conference 2026｜12月8日(火)・9日(水)オンライン開催",
       "started_at": "2026-12-08T13:20:00+09:00",
       "place": "オンライン配信",
-      "accepted": 183,
+      "accepted": 188,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -324,7 +323,7 @@
       "catch": "「自走するAI」を業務に組み込む仕組みづくり",
       "started_at": "2026-12-16T19:15:00+09:00",
       "place": "オンライン",
-      "accepted": 176,
+      "accepted": 180,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -346,7 +345,7 @@
       "catch": "毎週やってます",
       "started_at": "2026-12-09T20:00:00+09:00",
       "place": "オンライン",
-      "accepted": 156,
+      "accepted": 166,
       "limit": 300,
       "matched_keywords": [
         "AI",
@@ -358,6 +357,50 @@
       "url": "https://nandemo.connpass.com/event/414737/",
       "join_url": "https://nandemo.connpass.com/event/414737/join/",
       "image_url": "https://media.connpass.com/thumbs/52/c1/52c1886dd9e781aa6d93d15d38f2a095.png",
+      "is_new": false
+    },
+    {
+      "event_id": 414341,
+      "title": "Claude Code開発ノウハウ大公開スペシャル#2 by クラスメソッド",
+      "catch": "",
+      "started_at": "2026-12-14T19:00:00+09:00",
+      "place": "クラスメソッド 大阪オフィス",
+      "accepted": 153,
+      "limit": null,
+      "matched_keywords": [
+        "AI",
+        "Claude",
+        "生成AI"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://classmethod.connpass.com/event/414341/",
+      "join_url": "https://classmethod.connpass.com/event/414341/join/",
+      "image_url": "https://media.connpass.com/thumbs/27/c0/27c04a0039046daca85499fa90052a49.png",
+      "is_new": false
+    },
+    {
+      "event_id": 411574,
+      "title": "3社が語る、AI利活用を見据えたデータ基盤の整備と運用",
+      "catch": "",
+      "started_at": "2026-12-15T19:00:00+09:00",
+      "place": "オンライン",
+      "accepted": 150,
+      "limit": null,
+      "matched_keywords": [
+        "AI",
+        "RAG",
+        "TypeScript",
+        "フロントエンド"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント"
+      ],
+      "url": "https://levtechlab.connpass.com/event/411574/",
+      "join_url": "https://levtechlab.connpass.com/event/411574/join/",
+      "image_url": "https://media.connpass.com/thumbs/ad/fa/adfaf251f431a08b6e5ed39b434d1d12.png",
       "is_new": false
     },
     {
@@ -381,47 +424,25 @@
       "is_new": false
     },
     {
-      "event_id": 411574,
-      "title": "3社が語る、AI利活用を見据えたデータ基盤の整備と運用",
+      "event_id": 414710,
+      "title": "広木大地さん新刊先取り解説！現場で武器になる『ソフトウェアダークファクトリー』",
       "catch": "",
-      "started_at": "2026-12-15T19:00:00+09:00",
+      "started_at": "2026-12-23T19:00:00+09:00",
       "place": "オンライン",
-      "accepted": 148,
+      "accepted": 150,
       "limit": null,
       "matched_keywords": [
         "AI",
-        "RAG",
-        "TypeScript",
-        "フロントエンド"
+        "エージェント",
+        "Web"
       ],
       "matched_categories": [
         "AI",
         "フロント"
       ],
-      "url": "https://levtechlab.connpass.com/event/411574/",
-      "join_url": "https://levtechlab.connpass.com/event/411574/join/",
-      "image_url": "https://media.connpass.com/thumbs/ad/fa/adfaf251f431a08b6e5ed39b434d1d12.png",
-      "is_new": false
-    },
-    {
-      "event_id": 414341,
-      "title": "Claude Code開発ノウハウ大公開スペシャル#2 by クラスメソッド",
-      "catch": "",
-      "started_at": "2026-12-14T19:00:00+09:00",
-      "place": "クラスメソッド 大阪オフィス",
-      "accepted": 145,
-      "limit": null,
-      "matched_keywords": [
-        "AI",
-        "Claude",
-        "生成AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://classmethod.connpass.com/event/414341/",
-      "join_url": "https://classmethod.connpass.com/event/414341/join/",
-      "image_url": "https://media.connpass.com/thumbs/27/c0/27c04a0039046daca85499fa90052a49.png",
+      "url": "https://findy.connpass.com/event/414710/",
+      "join_url": "https://findy.connpass.com/event/414710/join/",
+      "image_url": "https://media.connpass.com/thumbs/50/80/508006ccbe9b10fcbf152b2b87220ee7.png",
       "is_new": false
     },
     {
@@ -430,7 +451,7 @@
       "catch": "",
       "started_at": "2026-12-12T20:00:00+09:00",
       "place": "オンライン開催",
-      "accepted": 141,
+      "accepted": 146,
       "limit": 300,
       "matched_keywords": [
         "AI",
@@ -449,12 +470,33 @@
       "is_new": false
     },
     {
+      "event_id": 413862,
+      "title": "AIはレガシーシステムをどこまで変えたのか？ レガシーモダナイゼーションにおけるAI活用の実践知",
+      "catch": "",
+      "started_at": "2026-12-16T12:00:00+09:00",
+      "place": "オンライン",
+      "accepted": 143,
+      "limit": 200,
+      "matched_keywords": [
+        "AI",
+        "生成AI",
+        "エージェント"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://findy-tools.connpass.com/event/413862/",
+      "join_url": "https://findy-tools.connpass.com/event/413862/join/",
+      "image_url": "https://media.connpass.com/thumbs/fd/bf/fdbff7e3b8901290ed4774f0b91e48ee.png",
+      "is_new": false
+    },
+    {
       "event_id": 412627,
       "title": "Laboratory Automation月例勉強会 / 2026.12",
       "catch": "2026年12月開催分です。大阪とオンラインのハイブリッド開催です。",
       "started_at": "2026-12-18T13:00:00+09:00",
       "place": "Nakanoshima Qross",
-      "accepted": 139,
+      "accepted": 141,
       "limit": 252,
       "matched_keywords": [
         "AI",
@@ -474,7 +516,7 @@
       "catch": "LLMとツールのループを自分で回す",
       "started_at": "2026-12-10T18:30:00+09:00",
       "place": "Zoomによるウェビナー",
-      "accepted": 138,
+      "accepted": 139,
       "limit": 150,
       "matched_keywords": [
         "AI",
@@ -491,55 +533,12 @@
       "is_new": false
     },
     {
-      "event_id": 414710,
-      "title": "広木大地さん新刊先取り解説！現場で武器になる『ソフトウェアダークファクトリー』",
-      "catch": "",
-      "started_at": "2026-12-23T19:00:00+09:00",
-      "place": "オンライン",
-      "accepted": 138,
-      "limit": null,
-      "matched_keywords": [
-        "AI",
-        "エージェント",
-        "Web"
-      ],
-      "matched_categories": [
-        "AI",
-        "フロント"
-      ],
-      "url": "https://findy.connpass.com/event/414710/",
-      "join_url": "https://findy.connpass.com/event/414710/join/",
-      "image_url": "https://media.connpass.com/thumbs/50/80/508006ccbe9b10fcbf152b2b87220ee7.png",
-      "is_new": false
-    },
-    {
-      "event_id": 413862,
-      "title": "AIはレガシーシステムをどこまで変えたのか？ レガシーモダナイゼーションにおけるAI活用の実践知",
-      "catch": "",
-      "started_at": "2026-12-16T12:00:00+09:00",
-      "place": "オンライン",
-      "accepted": 133,
-      "limit": 200,
-      "matched_keywords": [
-        "AI",
-        "生成AI",
-        "エージェント"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://findy-tools.connpass.com/event/413862/",
-      "join_url": "https://findy-tools.connpass.com/event/413862/join/",
-      "image_url": "https://media.connpass.com/thumbs/fd/bf/fdbff7e3b8901290ed4774f0b91e48ee.png",
-      "is_new": false
-    },
-    {
       "event_id": 411411,
       "title": "Zennfes Autumn 2026 オフライン",
       "catch": "「Zennのトップページを再現する」をテーマに、Zennの人気著者による登壇やトークセッションなど！",
       "started_at": "2026-12-12T12:00:00+09:00",
       "place": "クラスメソッド日比谷オフィス",
-      "accepted": 132,
+      "accepted": 138,
       "limit": 217,
       "matched_keywords": [
         "AI",
@@ -555,6 +554,25 @@
       "url": "https://classmethod.connpass.com/event/411411/",
       "join_url": "https://classmethod.connpass.com/event/411411/join/",
       "image_url": "https://media.connpass.com/thumbs/92/df/92df19d4effcb97c8d7214189e3bf535.png",
+      "is_new": false
+    },
+    {
+      "event_id": 408569,
+      "title": "Apache Iceberg Meetup Japan #8",
+      "catch": "Icebergミートアップ第8回！",
+      "started_at": "2026-12-07T18:30:00+09:00",
+      "place": "グーグル・クラウド・ジャパン合同会社",
+      "accepted": 132,
+      "limit": 365,
+      "matched_keywords": [
+        "AI"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://iceberg.connpass.com/event/408569/",
+      "join_url": "https://iceberg.connpass.com/event/408569/join/",
+      "image_url": "https://media.connpass.com/thumbs/13/60/13608d7150effae3e2aeb189369d1d07.png",
       "is_new": false
     },
     {
@@ -583,25 +601,6 @@
       "is_new": false
     },
     {
-      "event_id": 408569,
-      "title": "Apache Iceberg Meetup Japan #8",
-      "catch": "Icebergミートアップ第8回！",
-      "started_at": "2026-12-07T18:30:00+09:00",
-      "place": "グーグル・クラウド・ジャパン合同会社",
-      "accepted": 126,
-      "limit": 365,
-      "matched_keywords": [
-        "AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://iceberg.connpass.com/event/408569/",
-      "join_url": "https://iceberg.connpass.com/event/408569/join/",
-      "image_url": "https://media.connpass.com/thumbs/13/60/13608d7150effae3e2aeb189369d1d07.png",
-      "is_new": false
-    },
-    {
       "event_id": 412571,
       "title": "Redefining Boundaries - LayerX Web Frontend Night",
       "catch": "AI時代のFrontend Enabling、進化するエコシステムや開発者体験のこれからを語ります！",
@@ -625,95 +624,12 @@
       "is_new": false
     },
     {
-      "event_id": 412231,
-      "title": "【日程変更】※12/15 (火) 開催 ／ フューチャーの事例に学ぶ、『AIエージェント実装』の基本",
-      "catch": "PoC止まりを打破する、仕組みの体系理解と設計・制約の要点",
-      "started_at": "2026-12-15T19:00:00+09:00",
-      "place": "オンライン",
-      "accepted": 120,
-      "limit": null,
-      "matched_keywords": [
-        "AI",
-        "生成AI",
-        "エージェント",
-        "Web"
-      ],
-      "matched_categories": [
-        "AI",
-        "フロント"
-      ],
-      "url": "https://findy.connpass.com/event/412231/",
-      "join_url": "https://findy.connpass.com/event/412231/join/",
-      "image_url": "https://media.connpass.com/thumbs/64/76/64768558f568cf453f3d4d9a25d7b516.png",
-      "is_new": false
-    },
-    {
-      "event_id": 404336,
-      "title": "PyCon mini Tokyo with PythonAsia conference",
-      "catch": "日本とアジアのコミュニティの交流を目的としたPythonカンファレンスです！",
-      "started_at": "2026-12-12T10:00:00+09:00",
-      "place": "GMOインターネットグループ　グループ第二本社　GMO Yours・フクラス",
-      "accepted": 117,
-      "limit": 180,
-      "matched_keywords": [
-        "AI",
-        "RAG",
-        "Web"
-      ],
-      "matched_categories": [
-        "AI",
-        "フロント"
-      ],
-      "url": "https://pyconjp.connpass.com/event/404336/",
-      "join_url": "https://pyconjp.connpass.com/event/404336/join/",
-      "image_url": "https://media.connpass.com/thumbs/07/f2/07f2bce69aad9a08fc2b8e281f501a67.png",
-      "is_new": false
-    },
-    {
-      "event_id": 414219,
-      "title": "【Copilot認定資格_AB-730 勉強会】第3回 責任ある AI と、答えの確かめ方（45分）",
-      "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
-      "started_at": "2026-12-10T20:15:00+09:00",
-      "place": "オンライン",
-      "accepted": 115,
-      "limit": 201,
-      "matched_keywords": [
-        "AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://powerautomate-create.connpass.com/event/414219/",
-      "join_url": "https://powerautomate-create.connpass.com/event/414219/join/",
-      "image_url": "https://media.connpass.com/thumbs/0e/05/0e05b7b71f26eeecac4275db084a951d.png",
-      "is_new": false
-    },
-    {
-      "event_id": 404589,
-      "title": "Kernel/VM探検隊@北陸 Part 9",
-      "catch": "今回も夜の部だったり、他にもいろいろアルヨ",
-      "started_at": "2026-12-05T10:30:00+09:00",
-      "place": "近江町いちば館4階集会室（近江町交流プラザ）",
-      "accepted": 113,
-      "limit": 65598,
-      "matched_keywords": [
-        "UX"
-      ],
-      "matched_categories": [
-        "PdM"
-      ],
-      "url": "https://kernelvm.connpass.com/event/404589/",
-      "join_url": "https://kernelvm.connpass.com/event/404589/join/",
-      "image_url": "https://media.connpass.com/thumbs/2f/0d/2f0d9b9d2c3faa9d8067fe61e9a73743.png",
-      "is_new": false
-    },
-    {
       "event_id": 414921,
       "title": "AIフル活用 “成果の出る”SNS運用",
       "catch": "",
       "started_at": "2026-12-17T20:00:00+09:00",
       "place": "オンライン開催",
-      "accepted": 111,
+      "accepted": 123,
       "limit": 300,
       "matched_keywords": [
         "AI",
@@ -732,23 +648,67 @@
       "is_new": false
     },
     {
-      "event_id": 411451,
-      "title": "Mix Leap Final - 9年間の軌跡と、次のつながりへ",
-      "catch": "LINEヤフー大阪オフィスが主催する「Mix Leap」の最終回イベントです。",
-      "started_at": "2026-12-11T14:00:00+09:00",
-      "place": "LINEヤフー大阪オフィス",
-      "accepted": 107,
-      "limit": 110,
+      "event_id": 412231,
+      "title": "【日程変更】※12/15 (火) 開催 ／ フューチャーの事例に学ぶ、『AIエージェント実装』の基本",
+      "catch": "PoC止まりを打破する、仕組みの体系理解と設計・制約の要点",
+      "started_at": "2026-12-15T19:00:00+09:00",
+      "place": "オンライン",
+      "accepted": 122,
+      "limit": null,
       "matched_keywords": [
         "AI",
-        "生成AI"
+        "生成AI",
+        "エージェント",
+        "Web"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント"
+      ],
+      "url": "https://findy.connpass.com/event/412231/",
+      "join_url": "https://findy.connpass.com/event/412231/join/",
+      "image_url": "https://media.connpass.com/thumbs/64/76/64768558f568cf453f3d4d9a25d7b516.png",
+      "is_new": false
+    },
+    {
+      "event_id": 414219,
+      "title": "【Copilot認定資格_AB-730 勉強会】第3回 責任ある AI と、答えの確かめ方（45分）",
+      "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
+      "started_at": "2026-12-10T20:15:00+09:00",
+      "place": "オンライン",
+      "accepted": 121,
+      "limit": 201,
+      "matched_keywords": [
+        "AI"
       ],
       "matched_categories": [
         "AI"
       ],
-      "url": "https://lycorp-osaka-jp.connpass.com/event/411451/",
-      "join_url": "https://lycorp-osaka-jp.connpass.com/event/411451/join/",
-      "image_url": "https://media.connpass.com/thumbs/7a/53/7a539efc2b629417e23192809fc91884.png",
+      "url": "https://powerautomate-create.connpass.com/event/414219/",
+      "join_url": "https://powerautomate-create.connpass.com/event/414219/join/",
+      "image_url": "https://media.connpass.com/thumbs/0e/05/0e05b7b71f26eeecac4275db084a951d.png",
+      "is_new": false
+    },
+    {
+      "event_id": 404336,
+      "title": "PyCon mini Tokyo with PythonAsia conference",
+      "catch": "日本とアジアのコミュニティの交流を目的としたPythonカンファレンスです！",
+      "started_at": "2026-12-12T10:00:00+09:00",
+      "place": "GMOインターネットグループ　グループ第二本社　GMO Yours・フクラス",
+      "accepted": 119,
+      "limit": 180,
+      "matched_keywords": [
+        "AI",
+        "RAG",
+        "Web"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント"
+      ],
+      "url": "https://pyconjp.connpass.com/event/404336/",
+      "join_url": "https://pyconjp.connpass.com/event/404336/join/",
+      "image_url": "https://media.connpass.com/thumbs/07/f2/07f2bce69aad9a08fc2b8e281f501a67.png",
       "is_new": false
     },
     {
@@ -757,7 +717,7 @@
       "catch": "LLMに関する論文輪読&実装",
       "started_at": "2026-12-08T20:00:00+09:00",
       "place": null,
-      "accepted": 106,
+      "accepted": 111,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -773,13 +733,13 @@
       "is_new": false
     },
     {
-      "event_id": 409561,
-      "title": "Japan.R 2026",
-      "catch": "",
-      "started_at": "2026-12-05T11:00:00+09:00",
-      "place": "ラクスル株式会社",
-      "accepted": 103,
-      "limit": 119,
+      "event_id": 411451,
+      "title": "Mix Leap Final - 9年間の軌跡と、次のつながりへ",
+      "catch": "LINEヤフー大阪オフィスが主催する「Mix Leap」の最終回イベントです。",
+      "started_at": "2026-12-11T14:00:00+09:00",
+      "place": "LINEヤフー大阪オフィス",
+      "accepted": 110,
+      "limit": 110,
       "matched_keywords": [
         "AI",
         "生成AI"
@@ -787,9 +747,9 @@
       "matched_categories": [
         "AI"
       ],
-      "url": "https://japanr.connpass.com/event/409561/",
-      "join_url": "https://japanr.connpass.com/event/409561/join/",
-      "image_url": "https://media.connpass.com/thumbs/25/c3/25c3c0ea6d5f6d3b99a042926a158f2e.png",
+      "url": "https://lycorp-osaka-jp.connpass.com/event/411451/",
+      "join_url": "https://lycorp-osaka-jp.connpass.com/event/411451/join/",
+      "image_url": "https://media.connpass.com/thumbs/7a/53/7a539efc2b629417e23192809fc91884.png",
       "is_new": false
     },
     {
@@ -798,7 +758,7 @@
       "catch": "～ エージェントビルダーで、開発標準に沿ったフローの作成を支援 ～",
       "started_at": "2026-12-07T20:00:00+09:00",
       "place": "オンライン",
-      "accepted": 101,
+      "accepted": 108,
       "limit": 122,
       "matched_keywords": [
         "エージェント"
@@ -809,7 +769,7 @@
       "url": "https://gyomu-copilot.connpass.com/event/414494/",
       "join_url": "https://gyomu-copilot.connpass.com/event/414494/join/",
       "image_url": "https://media.connpass.com/thumbs/9b/79/9b7993309ee564b65e16dde4c91e90ec.png",
-      "is_new": true
+      "is_new": false
     },
     {
       "event_id": 412578,
@@ -830,26 +790,6 @@
       "url": "https://mercari.connpass.com/event/412578/",
       "join_url": "https://mercari.connpass.com/event/412578/join/",
       "image_url": "https://media.connpass.com/thumbs/30/d8/30d8a351cc063f9aecede33e803c3d69.png",
-      "is_new": false
-    },
-    {
-      "event_id": 410931,
-      "title": "第04回shirosec セキュリティフレームワーク編",
-      "catch": "",
-      "started_at": "2026-12-09T18:30:00+09:00",
-      "place": "docomo R&D OPEN LAB ODAIBA",
-      "accepted": 100,
-      "limit": 100,
-      "matched_keywords": [
-        "AI",
-        "生成AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://shirosec.connpass.com/event/410931/",
-      "join_url": "https://shirosec.connpass.com/event/410931/join/",
-      "image_url": "https://media.connpass.com/thumbs/31/b1/31b1691e48d68601e8dfae61fde1a4c2.png",
       "is_new": false
     },
     {

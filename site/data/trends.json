@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:57:35+09:00",
+  "updated_at": "2026-12-06T11:20:06+09:00",
   "trends": [
     {
       "term": "AI",
@@ -7,11 +7,11 @@
     },
     {
       "term": "AWS",
-      "count": 59
+      "count": 57
     },
     {
       "term": "セキュリティ",
-      "count": 31
+      "count": 32
     },
     {
       "term": "Go",
@@ -19,22 +19,18 @@
     },
     {
       "term": "エージェント",
-      "count": 17
-    },
-    {
-      "term": "Web",
-      "count": 14
+      "count": 19
     },
     {
       "term": "Claude",
-      "count": 11
+      "count": 12
     },
     {
       "term": "LLM",
       "count": 11
     },
     {
-      "term": "Python",
+      "term": "Web",
       "count": 11
     },
     {
@@ -46,11 +42,11 @@
       "count": 10
     },
     {
-      "term": "Ruby",
+      "term": "Python",
       "count": 10
     },
     {
-      "term": "テスト",
+      "term": "Ruby",
       "count": 10
     },
     {
@@ -62,8 +58,8 @@
       "count": 9
     },
     {
-      "term": "MCP",
-      "count": 6
+      "term": "テスト",
+      "count": 9
     },
     {
       "term": "SRE",
@@ -78,7 +74,7 @@
       "count": 6
     },
     {
-      "term": "Java",
+      "term": "MCP",
       "count": 5
     },
     {
@@ -98,16 +94,16 @@
       "count": 3
     },
     {
-      "term": "QA",
+      "term": "Codex",
       "count": 3
     },
     {
-      "term": "Codex",
-      "count": 2
+      "term": "Java",
+      "count": 3
     },
     {
-      "term": "DevOps",
-      "count": 2
+      "term": "QA",
+      "count": 3
     },
     {
       "term": "Kubernetes",
@@ -120,6 +116,14 @@
     {
       "term": "プロンプト",
       "count": 2
+    },
+    {
+      "term": "DevOps",
+      "count": 1
+    },
+    {
+      "term": "Gemini",
+      "count": 1
     },
     {
       "term": "Iceberg",
