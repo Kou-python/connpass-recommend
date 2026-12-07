@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T11:20:06+09:00",
+  "updated_at": "2026-12-07T11:31:15+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 233
+      "count": 231
     },
     {
       "term": "AWS",
-      "count": 57
+      "count": 55
     },
     {
       "term": "セキュリティ",
@@ -22,8 +22,16 @@
       "count": 19
     },
     {
-      "term": "Claude",
+      "term": "デザイン",
       "count": 12
+    },
+    {
+      "term": "Claude",
+      "count": 11
+    },
+    {
+      "term": "Copilot",
+      "count": 11
     },
     {
       "term": "LLM",
@@ -34,14 +42,6 @@
       "count": 11
     },
     {
-      "term": "生成AI",
-      "count": 11
-    },
-    {
-      "term": "Copilot",
-      "count": 10
-    },
-    {
       "term": "Python",
       "count": 10
     },
@@ -50,7 +50,11 @@
       "count": 10
     },
     {
-      "term": "デザイン",
+      "term": "テスト",
+      "count": 10
+    },
+    {
+      "term": "生成AI",
       "count": 10
     },
     {
@@ -58,16 +62,8 @@
       "count": 9
     },
     {
-      "term": "テスト",
-      "count": 9
-    },
-    {
       "term": "SRE",
-      "count": 6
-    },
-    {
-      "term": "フロントエンド",
-      "count": 6
+      "count": 7
     },
     {
       "term": "脆弱性",
@@ -79,6 +75,10 @@
     },
     {
       "term": "RAG",
+      "count": 5
+    },
+    {
+      "term": "フロントエンド",
       "count": 5
     },
     {
@@ -94,16 +94,16 @@
       "count": 3
     },
     {
-      "term": "Codex",
-      "count": 3
-    },
-    {
       "term": "Java",
       "count": 3
     },
     {
       "term": "QA",
       "count": 3
+    },
+    {
+      "term": "Codex",
+      "count": 2
     },
     {
       "term": "Kubernetes",
