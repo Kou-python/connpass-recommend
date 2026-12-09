@@ -1,25 +1,29 @@
 {
-  "updated_at": "2026-12-08T16:09:23+09:00",
+  "updated_at": "2026-12-09T14:36:44+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 244
+      "count": 240
     },
     {
       "term": "AWS",
-      "count": 54
+      "count": 56
     },
     {
       "term": "セキュリティ",
-      "count": 31
+      "count": 33
     },
     {
       "term": "Go",
-      "count": 27
+      "count": 28
     },
     {
       "term": "エージェント",
-      "count": 18
+      "count": 19
+    },
+    {
+      "term": "デザイン",
+      "count": 13
     },
     {
       "term": "Claude",
@@ -27,10 +31,6 @@
     },
     {
       "term": "Web",
-      "count": 12
-    },
-    {
-      "term": "デザイン",
       "count": 12
     },
     {
@@ -42,10 +42,6 @@
       "count": 10
     },
     {
-      "term": "Python",
-      "count": 10
-    },
-    {
       "term": "Ruby",
       "count": 10
     },
@@ -54,27 +50,31 @@
       "count": 10
     },
     {
+      "term": "Python",
+      "count": 9
+    },
+    {
       "term": "生成AI",
-      "count": 10
+      "count": 9
     },
     {
       "term": "UX",
       "count": 8
     },
     {
-      "term": "SRE",
+      "term": "RAG",
       "count": 7
     },
     {
-      "term": "RAG",
+      "term": "MCP",
       "count": 6
     },
     {
-      "term": "ChatGPT",
-      "count": 5
+      "term": "SRE",
+      "count": 6
     },
     {
-      "term": "MCP",
+      "term": "Azure",
       "count": 5
     },
     {
@@ -82,7 +82,7 @@
       "count": 5
     },
     {
-      "term": "Azure",
+      "term": "ChatGPT",
       "count": 4
     },
     {
