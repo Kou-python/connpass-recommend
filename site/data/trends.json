@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T18:28:29+09:00",
+  "updated_at": "2026-12-11T19:57:34+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 233
+      "count": 214
     },
     {
       "term": "AWS",
-      "count": 56
+      "count": 53
     },
     {
       "term": "セキュリティ",
-      "count": 30
+      "count": 28
     },
     {
       "term": "Go",
-      "count": 29
+      "count": 26
     },
     {
       "term": "エージェント",
-      "count": 18
+      "count": 17
     },
     {
       "term": "Claude",
@@ -34,23 +34,11 @@
       "count": 11
     },
     {
-      "term": "Ruby",
-      "count": 10
-    },
-    {
       "term": "テスト",
       "count": 10
     },
     {
-      "term": "Copilot",
-      "count": 9
-    },
-    {
-      "term": "LLM",
-      "count": 9
-    },
-    {
-      "term": "Python",
+      "term": "Ruby",
       "count": 9
     },
     {
@@ -58,11 +46,23 @@
       "count": 9
     },
     {
+      "term": "Copilot",
+      "count": 8
+    },
+    {
+      "term": "Python",
+      "count": 8
+    },
+    {
+      "term": "LLM",
+      "count": 7
+    },
+    {
       "term": "RAG",
       "count": 7
     },
     {
-      "term": "SRE",
+      "term": "生成AI",
       "count": 7
     },
     {
@@ -70,8 +70,8 @@
       "count": 6
     },
     {
-      "term": "生成AI",
-      "count": 6
+      "term": "ChatGPT",
+      "count": 5
     },
     {
       "term": "MCP",
@@ -82,20 +82,16 @@
       "count": 5
     },
     {
-      "term": "ChatGPT",
+      "term": "Java",
+      "count": 4
+    },
+    {
+      "term": "SRE",
       "count": 4
     },
     {
       "term": "フロントエンド",
       "count": 4
-    },
-    {
-      "term": "Databricks",
-      "count": 3
-    },
-    {
-      "term": "Java",
-      "count": 3
     },
     {
       "term": "QA",
@@ -107,6 +103,10 @@
     },
     {
       "term": "Codex",
+      "count": 2
+    },
+    {
+      "term": "Databricks",
       "count": 2
     },
     {
