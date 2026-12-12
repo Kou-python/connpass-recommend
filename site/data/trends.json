@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T19:57:34+09:00",
+  "updated_at": "2026-12-12T20:03:55+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 214
+      "count": 209
     },
     {
       "term": "AWS",
@@ -11,11 +11,11 @@
     },
     {
       "term": "セキュリティ",
-      "count": 28
+      "count": 26
     },
     {
       "term": "Go",
-      "count": 26
+      "count": 25
     },
     {
       "term": "エージェント",
@@ -26,20 +26,16 @@
       "count": 12
     },
     {
-      "term": "デザイン",
+      "term": "Web",
       "count": 12
     },
     {
-      "term": "Web",
+      "term": "デザイン",
       "count": 11
     },
     {
       "term": "テスト",
       "count": 10
-    },
-    {
-      "term": "Ruby",
-      "count": 9
     },
     {
       "term": "UX",
@@ -62,11 +58,15 @@
       "count": 7
     },
     {
-      "term": "生成AI",
+      "term": "Ruby",
       "count": 7
     },
     {
       "term": "Azure",
+      "count": 6
+    },
+    {
+      "term": "生成AI",
       "count": 6
     },
     {
@@ -86,10 +86,6 @@
       "count": 4
     },
     {
-      "term": "SRE",
-      "count": 4
-    },
-    {
       "term": "フロントエンド",
       "count": 4
     },
@@ -98,7 +94,11 @@
       "count": 3
     },
     {
-      "term": "React",
+      "term": "SRE",
+      "count": 3
+    },
+    {
+      "term": "データ基盤",
       "count": 3
     },
     {
@@ -114,7 +114,7 @@
       "count": 2
     },
     {
-      "term": "データ基盤",
+      "term": "React",
       "count": 2
     },
     {
