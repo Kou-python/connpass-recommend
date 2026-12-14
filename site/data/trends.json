@@ -1,33 +1,37 @@
 {
-  "updated_at": "2026-12-13T18:07:58+09:00",
+  "updated_at": "2026-12-14T18:32:53+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 198
+      "count": 192
     },
     {
       "term": "AWS",
-      "count": 45
+      "count": 47
     },
     {
       "term": "セキュリティ",
-      "count": 23
+      "count": 21
     },
     {
       "term": "Go",
-      "count": 22
+      "count": 20
     },
     {
       "term": "エージェント",
-      "count": 19
+      "count": 16
     },
     {
       "term": "Claude",
-      "count": 12
+      "count": 10
+    },
+    {
+      "term": "Copilot",
+      "count": 8
     },
     {
       "term": "Web",
-      "count": 9
+      "count": 8
     },
     {
       "term": "テスト",
@@ -36,10 +40,6 @@
     {
       "term": "デザイン",
       "count": 8
-    },
-    {
-      "term": "Copilot",
-      "count": 7
     },
     {
       "term": "LLM",
@@ -58,19 +58,15 @@
       "count": 7
     },
     {
+      "term": "生成AI",
+      "count": 7
+    },
+    {
       "term": "Ruby",
       "count": 6
     },
     {
-      "term": "生成AI",
-      "count": 6
-    },
-    {
       "term": "Azure",
-      "count": 5
-    },
-    {
-      "term": "ChatGPT",
       "count": 5
     },
     {
@@ -82,6 +78,10 @@
       "count": 5
     },
     {
+      "term": "ChatGPT",
+      "count": 4
+    },
+    {
       "term": "フロントエンド",
       "count": 4
     },
@@ -91,6 +91,10 @@
     },
     {
       "term": "QA",
+      "count": 3
+    },
+    {
+      "term": "SRE",
       "count": 3
     },
     {
@@ -110,14 +114,6 @@
       "count": 2
     },
     {
-      "term": "React",
-      "count": 2
-    },
-    {
-      "term": "SRE",
-      "count": 2
-    },
-    {
       "term": "プロンプト",
       "count": 2
     },
@@ -131,6 +127,10 @@
     },
     {
       "term": "Kotlin",
+      "count": 1
+    },
+    {
+      "term": "React",
       "count": 1
     }
   ]
