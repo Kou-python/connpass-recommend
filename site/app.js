@@ -61,6 +61,9 @@ function toggleApplied(eventId) {
   }
   persistOverrides();
   renderEvents();
+  window.dispatchEvent(new CustomEvent('connpass:applied-changed', {
+    detail: { eventId, applied: isApplied(eventId) },
+  }));
 }
 
 function formatDate(isoString) {
@@ -111,11 +114,19 @@ function renderFilters(trendTerms) {
 
 function selectFilter(key) {
   activeCategory = key;
-  document.querySelectorAll('.filter-chip').forEach((b) => {
-    b.classList.toggle('active', b.dataset.category === key);
-  });
+  if (key !== 'all' && !trendChipTerms.includes(key)) {
+    trendChipTerms = [key, ...trendChipTerms];
+    renderFilters(trendChipTerms);
+  } else {
+    document.querySelectorAll('.filter-chip').forEach((b) => {
+      b.classList.toggle('active', b.dataset.category === key);
+    });
+  }
   syncUrlTag(key);
   renderEvents();
+  window.dispatchEvent(new CustomEvent('connpass:filter-changed', {
+    detail: { category: key },
+  }));
 }
 
 function syncUrlTag(key) {
@@ -297,6 +308,10 @@ async function init() {
 
   renderFilters(trendChipTerms);
   renderEvents();
+
+  const loadedDetail = { events: allEvents, trends };
+  window.__connpassLoadedDetail = loadedDetail;
+  window.dispatchEvent(new CustomEvent('connpass:loaded', { detail: loadedDetail }));
 }
 
 init();
