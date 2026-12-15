@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T18:32:53+09:00",
+  "updated_at": "2026-12-16T00:26:48+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 192
+      "count": 176
     },
     {
       "term": "AWS",
-      "count": 47
+      "count": 52
     },
     {
       "term": "セキュリティ",
@@ -15,11 +15,11 @@
     },
     {
       "term": "Go",
-      "count": 20
+      "count": 17
     },
     {
       "term": "エージェント",
-      "count": 16
+      "count": 17
     },
     {
       "term": "Claude",
@@ -27,10 +27,10 @@
     },
     {
       "term": "Copilot",
-      "count": 8
+      "count": 9
     },
     {
-      "term": "Web",
+      "term": "LLM",
       "count": 8
     },
     {
@@ -38,19 +38,7 @@
       "count": 8
     },
     {
-      "term": "デザイン",
-      "count": 8
-    },
-    {
-      "term": "LLM",
-      "count": 7
-    },
-    {
       "term": "Python",
-      "count": 7
-    },
-    {
-      "term": "RAG",
       "count": 7
     },
     {
@@ -58,8 +46,16 @@
       "count": 7
     },
     {
-      "term": "生成AI",
+      "term": "Web",
       "count": 7
+    },
+    {
+      "term": "デザイン",
+      "count": 7
+    },
+    {
+      "term": "RAG",
+      "count": 6
     },
     {
       "term": "Ruby",
@@ -70,27 +66,23 @@
       "count": 5
     },
     {
-      "term": "MCP",
+      "term": "生成AI",
       "count": 5
-    },
-    {
-      "term": "脆弱性",
-      "count": 5
-    },
-    {
-      "term": "ChatGPT",
-      "count": 4
     },
     {
       "term": "フロントエンド",
       "count": 4
     },
     {
-      "term": "Java",
+      "term": "脆弱性",
+      "count": 4
+    },
+    {
+      "term": "ChatGPT",
       "count": 3
     },
     {
-      "term": "QA",
+      "term": "Codex",
       "count": 3
     },
     {
@@ -98,19 +90,23 @@
       "count": 3
     },
     {
-      "term": "データ基盤",
-      "count": 3
-    },
-    {
-      "term": "Codex",
-      "count": 2
-    },
-    {
       "term": "Databricks",
       "count": 2
     },
     {
+      "term": "Java",
+      "count": 2
+    },
+    {
       "term": "Kubernetes",
+      "count": 2
+    },
+    {
+      "term": "MCP",
+      "count": 2
+    },
+    {
+      "term": "QA",
       "count": 2
     },
     {
@@ -131,6 +127,10 @@
     },
     {
       "term": "React",
+      "count": 1
+    },
+    {
+      "term": "データ基盤",
       "count": 1
     }
   ]
