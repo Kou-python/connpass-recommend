@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:26:48+09:00",
+  "updated_at": "2026-12-16T18:34:50+09:00",
   "trends": [
     {
       "term": "AI",
@@ -7,7 +7,7 @@
     },
     {
       "term": "AWS",
-      "count": 52
+      "count": 53
     },
     {
       "term": "セキュリティ",
@@ -19,7 +19,7 @@
     },
     {
       "term": "エージェント",
-      "count": 17
+      "count": 16
     },
     {
       "term": "Claude",
@@ -82,12 +82,12 @@
       "count": 3
     },
     {
-      "term": "Codex",
+      "term": "SRE",
       "count": 3
     },
     {
-      "term": "SRE",
-      "count": 3
+      "term": "Codex",
+      "count": 2
     },
     {
       "term": "Databricks",
