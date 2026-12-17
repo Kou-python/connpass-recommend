@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-16T18:34:50+09:00",
+  "updated_at": "2026-12-17T10:51:00+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 176
+      "count": 161
     },
     {
       "term": "AWS",
-      "count": 53
+      "count": 51
     },
     {
       "term": "セキュリティ",
-      "count": 21
-    },
-    {
-      "term": "Go",
-      "count": 17
+      "count": 20
     },
     {
       "term": "エージェント",
       "count": 16
     },
     {
+      "term": "Go",
+      "count": 15
+    },
+    {
       "term": "Claude",
-      "count": 10
+      "count": 8
     },
     {
       "term": "Copilot",
-      "count": 9
+      "count": 8
     },
     {
       "term": "LLM",
@@ -42,39 +42,31 @@
       "count": 7
     },
     {
-      "term": "UX",
-      "count": 7
-    },
-    {
       "term": "Web",
       "count": 7
     },
     {
       "term": "デザイン",
-      "count": 7
+      "count": 6
     },
     {
-      "term": "RAG",
+      "term": "生成AI",
       "count": 6
     },
     {
       "term": "Ruby",
-      "count": 6
+      "count": 5
+    },
+    {
+      "term": "UX",
+      "count": 5
     },
     {
       "term": "Azure",
-      "count": 5
-    },
-    {
-      "term": "生成AI",
-      "count": 5
-    },
-    {
-      "term": "フロントエンド",
       "count": 4
     },
     {
-      "term": "脆弱性",
+      "term": "RAG",
       "count": 4
     },
     {
@@ -82,16 +74,8 @@
       "count": 3
     },
     {
-      "term": "SRE",
+      "term": "プロンプト",
       "count": 3
-    },
-    {
-      "term": "Codex",
-      "count": 2
-    },
-    {
-      "term": "Databricks",
-      "count": 2
     },
     {
       "term": "Java",
@@ -110,11 +94,15 @@
       "count": 2
     },
     {
-      "term": "プロンプト",
+      "term": "SRE",
       "count": 2
     },
     {
-      "term": "DevOps",
+      "term": "フロントエンド",
+      "count": 2
+    },
+    {
+      "term": "Codex",
       "count": 1
     },
     {
@@ -131,6 +119,10 @@
     },
     {
       "term": "データ基盤",
+      "count": 1
+    },
+    {
+      "term": "脆弱性",
       "count": 1
     }
   ]
