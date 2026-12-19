@@ -1,36 +1,32 @@
 {
-  "updated_at": "2026-12-19T09:21:08+09:00",
+  "updated_at": "2026-12-20T08:54:54+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 146
+      "count": 139
     },
     {
       "term": "AWS",
-      "count": 47
+      "count": 45
     },
     {
       "term": "セキュリティ",
-      "count": 18
-    },
-    {
-      "term": "Go",
       "count": 16
     },
     {
       "term": "エージェント",
-      "count": 15
+      "count": 14
+    },
+    {
+      "term": "Go",
+      "count": 13
     },
     {
       "term": "LLM",
-      "count": 9
+      "count": 8
     },
     {
       "term": "Web",
-      "count": 9
-    },
-    {
-      "term": "Claude",
       "count": 7
     },
     {
@@ -38,27 +34,23 @@
       "count": 7
     },
     {
-      "term": "生成AI",
-      "count": 7
-    },
-    {
-      "term": "デザイン",
+      "term": "Claude",
       "count": 6
     },
     {
-      "term": "Copilot",
-      "count": 5
+      "term": "生成AI",
+      "count": 6
     },
     {
       "term": "Python",
       "count": 5
     },
     {
-      "term": "UX",
+      "term": "デザイン",
       "count": 5
     },
     {
-      "term": "Azure",
+      "term": "Copilot",
       "count": 4
     },
     {
@@ -66,11 +58,11 @@
       "count": 4
     },
     {
-      "term": "ChatGPT",
+      "term": "Azure",
       "count": 3
     },
     {
-      "term": "Java",
+      "term": "ChatGPT",
       "count": 3
     },
     {
@@ -78,8 +70,16 @@
       "count": 3
     },
     {
+      "term": "UX",
+      "count": 3
+    },
+    {
       "term": "プロンプト",
       "count": 3
+    },
+    {
+      "term": "Java",
+      "count": 2
     },
     {
       "term": "RAG",
@@ -95,6 +95,10 @@
     },
     {
       "term": "Codex",
+      "count": 1
+    },
+    {
+      "term": "DevOps",
       "count": 1
     },
     {
@@ -115,10 +119,6 @@
     },
     {
       "term": "MCP",
-      "count": 1
-    },
-    {
-      "term": "React",
       "count": 1
     },
     {
