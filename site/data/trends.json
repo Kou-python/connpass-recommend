@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20T08:54:54+09:00",
+  "updated_at": "2026-12-21T09:25:56+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 139
+      "count": 145
     },
     {
       "term": "AWS",
-      "count": 45
-    },
-    {
-      "term": "セキュリティ",
-      "count": 16
+      "count": 47
     },
     {
       "term": "エージェント",
-      "count": 14
+      "count": 15
+    },
+    {
+      "term": "セキュリティ",
+      "count": 15
     },
     {
       "term": "Go",
-      "count": 13
+      "count": 9
     },
     {
       "term": "LLM",
@@ -27,7 +27,7 @@
     },
     {
       "term": "Web",
-      "count": 7
+      "count": 8
     },
     {
       "term": "テスト",
