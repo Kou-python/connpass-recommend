@@ -1,44 +1,48 @@
 {
-  "updated_at": "2026-12-21T09:25:56+09:00",
+  "updated_at": "2026-12-22T11:43:40+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 145
+      "count": 142
     },
     {
       "term": "AWS",
-      "count": 47
+      "count": 45
     },
     {
       "term": "エージェント",
-      "count": 15
+      "count": 17
     },
     {
       "term": "セキュリティ",
-      "count": 15
+      "count": 13
     },
     {
       "term": "Go",
       "count": 9
     },
     {
+      "term": "Web",
+      "count": 9
+    },
+    {
+      "term": "Claude",
+      "count": 8
+    },
+    {
       "term": "LLM",
       "count": 8
     },
     {
-      "term": "Web",
+      "term": "テスト",
       "count": 8
     },
     {
-      "term": "テスト",
-      "count": 7
-    },
-    {
-      "term": "Claude",
+      "term": "Ruby",
       "count": 6
     },
     {
-      "term": "生成AI",
+      "term": "デザイン",
       "count": 6
     },
     {
@@ -46,23 +50,31 @@
       "count": 5
     },
     {
-      "term": "デザイン",
+      "term": "生成AI",
       "count": 5
     },
     {
-      "term": "Copilot",
-      "count": 4
-    },
-    {
-      "term": "Ruby",
-      "count": 4
-    },
-    {
       "term": "Azure",
-      "count": 3
+      "count": 4
+    },
+    {
+      "term": "UX",
+      "count": 4
+    },
+    {
+      "term": "脆弱性",
+      "count": 4
     },
     {
       "term": "ChatGPT",
+      "count": 3
+    },
+    {
+      "term": "Copilot",
+      "count": 3
+    },
+    {
+      "term": "Java",
       "count": 3
     },
     {
@@ -70,7 +82,7 @@
       "count": 3
     },
     {
-      "term": "UX",
+      "term": "RAG",
       "count": 3
     },
     {
@@ -78,24 +90,12 @@
       "count": 3
     },
     {
-      "term": "Java",
-      "count": 2
-    },
-    {
-      "term": "RAG",
+      "term": "Codex",
       "count": 2
     },
     {
       "term": "SRE",
       "count": 2
-    },
-    {
-      "term": "脆弱性",
-      "count": 2
-    },
-    {
-      "term": "Codex",
-      "count": 1
     },
     {
       "term": "DevOps",
@@ -107,14 +107,6 @@
     },
     {
       "term": "Gemini",
-      "count": 1
-    },
-    {
-      "term": "Kotlin",
-      "count": 1
-    },
-    {
-      "term": "Kubernetes",
       "count": 1
     },
     {
