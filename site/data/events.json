@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:43:40+09:00",
+  "updated_at": "2026-12-23T10:19:34+09:00",
   "events": [
     {
       "event_id": 411004,
@@ -7,7 +7,7 @@
       "catch": "北陸 IT エンジニアカンファレンス",
       "started_at": "2027-01-08T10:30:00+09:00",
       "place": "富山国際会議場",
-      "accepted": 369,
+      "accepted": 389,
       "limit": 488,
       "matched_keywords": [
         "AI"
@@ -26,7 +26,7 @@
       "catch": "",
       "started_at": "2026-12-23T19:00:00+09:00",
       "place": "オンライン",
-      "accepted": 283,
+      "accepted": 301,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -48,7 +48,7 @@
       "catch": "",
       "started_at": "2027-01-14T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 226,
+      "accepted": 234,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -65,54 +65,12 @@
       "is_new": false
     },
     {
-      "event_id": 414966,
-      "title": "【CDLEサイバーセキュリティ】AI × Security 勉強会#18",
-      "catch": "AI for Security, Security for AI",
-      "started_at": "2026-12-22T20:00:00+09:00",
-      "place": "オンライン",
-      "accepted": 200,
-      "limit": 230,
-      "matched_keywords": [
-        "AI",
-        "生成AI",
-        "エージェント"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://jdla.connpass.com/event/414966/",
-      "join_url": "https://jdla.connpass.com/event/414966/join/",
-      "image_url": "https://media.connpass.com/thumbs/79/22/7922d6203af524bfd0ea4adf4c7300ca.png",
-      "is_new": false
-    },
-    {
-      "event_id": 416274,
-      "title": "【Paper&Hacks #111】知識蒸留：単なるモノマネを超えた蒸留の最新トレンド",
-      "catch": "LLMに関する論文輪読&実装",
-      "started_at": "2026-12-22T20:00:00+09:00",
-      "place": null,
-      "accepted": 153,
-      "limit": null,
-      "matched_keywords": [
-        "AI",
-        "LLM",
-        "生成AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://matsuolab-community.connpass.com/event/416274/",
-      "join_url": "https://matsuolab-community.connpass.com/event/416274/join/",
-      "image_url": "https://media.connpass.com/thumbs/47/87/47874df347534b7274eb2c8e2c670021.png",
-      "is_new": false
-    },
-    {
       "event_id": 414958,
       "title": "そのハーネス、もう負債になっていませんか？ 「残す・手放す」の判断基準（登壇者：Kinopeeさん）",
       "catch": "Kinopee氏に聞く、これからのハーネスとの向き合い方",
       "started_at": "2027-01-19T19:15:00+09:00",
       "place": "オンライン",
-      "accepted": 152,
+      "accepted": 158,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -129,37 +87,12 @@
       "is_new": false
     },
     {
-      "event_id": 414536,
-      "title": "MLOps/LLMOps/AgentOps 忘年LT大会 2026！",
-      "catch": "ML, LLM, MLOps, LLMOps, AgentOps",
-      "started_at": "2026-12-22T19:00:00+09:00",
-      "place": "オンライン",
-      "accepted": 150,
-      "limit": 1006,
-      "matched_keywords": [
-        "AI",
-        "LLM",
-        "RAG",
-        "生成AI",
-        "エージェント",
-        "フロントエンド"
-      ],
-      "matched_categories": [
-        "AI",
-        "フロント"
-      ],
-      "url": "https://mlops.connpass.com/event/414536/",
-      "join_url": "https://mlops.connpass.com/event/414536/join/",
-      "image_url": "https://media.connpass.com/thumbs/6b/2e/6b2e6146c236843e827c24e13ed3db57.png",
-      "is_new": false
-    },
-    {
       "event_id": 415595,
       "title": "消したファイル、プロはどう復元する？｜セキュリティ実演ライブ",
       "catch": "初心者歓迎！林憲明さんの実演を、まさると一緒に見ながら学ぼう",
       "started_at": "2027-01-15T21:00:00+09:00",
       "place": "Youtubeライブ",
-      "accepted": 140,
+      "accepted": 142,
       "limit": 200,
       "matched_keywords": [
         "AI",
@@ -175,12 +108,33 @@
       "is_new": false
     },
     {
+      "event_id": 415573,
+      "title": "【20歳起業家による特別講演】「診断して終わり」を終わらせる─セキュリティ×AX起業家が見据える未来",
+      "catch": "～創業ストーリーと「AI診断×システム再構築」の技術的裏側～",
+      "started_at": "2027-01-21T19:30:00+09:00",
+      "place": "オンライン",
+      "accepted": 136,
+      "limit": 300,
+      "matched_keywords": [
+        "AI",
+        "Web"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント"
+      ],
+      "url": "https://west-sec.connpass.com/event/415573/",
+      "join_url": "https://west-sec.connpass.com/event/415573/join/",
+      "image_url": "",
+      "is_new": false
+    },
+    {
       "event_id": 406139,
       "title": "【第2回/DAY2/リアル&オンライン】データ界隈LT祭～新春！熱量と面白さを3分間に凝縮～",
       "catch": "3年後には登壇者1,000人の祝祭へ",
       "started_at": "2027-01-19T19:00:00+09:00",
       "place": "株式会社NTTドコモビジネスX",
-      "accepted": 126,
+      "accepted": 132,
       "limit": 735,
       "matched_keywords": [
         "AI",
@@ -204,12 +158,31 @@
       "is_new": false
     },
     {
+      "event_id": 413813,
+      "title": "BuriKaigi 2027 懇親会 (一般)",
+      "catch": "勉強会は前座！鰤しゃぶこそが本編！",
+      "started_at": "2027-01-09T19:00:00+09:00",
+      "place": "オークスカナルパークホテル富山",
+      "accepted": 126,
+      "limit": 150,
+      "matched_keywords": [
+        "AI"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://connpass.com/event/413813/",
+      "join_url": "https://connpass.com/event/413813/join/",
+      "image_url": "https://media.connpass.com/thumbs/72/86/7286209354318f1434a9a82fee2f531d.png",
+      "is_new": false
+    },
+    {
       "event_id": 415662,
       "title": "第7回 関東Kaggler会",
       "catch": "Kagglerがオフラインで集まれるイベントを関東で開催します！",
       "started_at": "2027-01-15T12:30:00+09:00",
       "place": "paiza株式会社",
-      "accepted": 118,
+      "accepted": 119,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -229,7 +202,7 @@
       "catch": "ライブデモで追うサイト乗っ取りの流れ",
       "started_at": "2027-01-19T19:00:00+09:00",
       "place": "オンライン配信",
-      "accepted": 108,
+      "accepted": 116,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -250,7 +223,7 @@
       "catch": "書籍「プラットフォームエンジニアリング実践ガイド」\t発売記念・先行販売会！",
       "started_at": "2027-01-20T18:30:00+09:00",
       "place": "AWS 麻布台ヒルズオフィス 36F Meeting Center Tokyo（MCT）",
-      "accepted": 106,
+      "accepted": 109,
       "limit": 652,
       "matched_keywords": [
         "AI",
@@ -266,32 +239,12 @@
       "is_new": false
     },
     {
-      "event_id": 413116,
-      "title": "DeNA × AI Talks #10 ECCV・Interspeech現地レポートと事業AIの現場",
-      "catch": "新卒1年目のAIエンジニアが語る、研究と事業の最前線",
-      "started_at": "2026-12-22T19:00:00+09:00",
-      "place": "DeNA 渋谷オフィス 40F",
-      "accepted": 105,
-      "limit": 360,
-      "matched_keywords": [
-        "AI",
-        "LLM"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://dena.connpass.com/event/413116/",
-      "join_url": "https://dena.connpass.com/event/413116/join/",
-      "image_url": "https://media.connpass.com/thumbs/50/51/5051d2095eeeb0781799d074c8119a5e.png",
-      "is_new": true
-    },
-    {
       "event_id": 411379,
       "title": "【Copilot認定資格_AB-730 勉強会】第4回 プロンプトとチャットの管理（45分）",
       "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
       "started_at": "2027-01-14T20:15:00+09:00",
       "place": "オンライン",
-      "accepted": 104,
+      "accepted": 105,
       "limit": 301,
       "matched_keywords": [
         "AI"
@@ -303,6 +256,26 @@
       "join_url": "https://powerautomate-create.connpass.com/event/411379/join/",
       "image_url": "https://media.connpass.com/thumbs/15/a7/15a79b0969343e5dc98d532bbcf0b9a9.png",
       "is_new": false
+    },
+    {
+      "event_id": 415583,
+      "title": "最強DB講義 #40 GraphRAG: 基礎から最新動向まで",
+      "catch": "",
+      "started_at": "2026-12-23T13:00:00+09:00",
+      "place": "オンライン",
+      "accepted": 103,
+      "limit": null,
+      "matched_keywords": [
+        "LLM",
+        "RAG"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://dblectures.connpass.com/event/415583/",
+      "join_url": "https://dblectures.connpass.com/event/415583/join/",
+      "image_url": "https://media.connpass.com/thumbs/45/4f/454f4e721c276e4b7bc91c0a5130cabb.png",
+      "is_new": true
     }
   ]
 }

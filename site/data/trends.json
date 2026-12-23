@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T11:43:40+09:00",
+  "updated_at": "2026-12-23T10:19:34+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 142
+      "count": 146
     },
     {
       "term": "AWS",
-      "count": 45
+      "count": 44
     },
     {
       "term": "エージェント",
@@ -15,14 +15,30 @@
     },
     {
       "term": "セキュリティ",
-      "count": 13
+      "count": 14
     },
     {
       "term": "Go",
-      "count": 9
+      "count": 10
     },
     {
       "term": "Web",
+      "count": 10
+    },
+    {
+      "term": "テスト",
+      "count": 10
+    },
+    {
+      "term": "LLM",
+      "count": 9
+    },
+    {
+      "term": "デザイン",
+      "count": 9
+    },
+    {
+      "term": "生成AI",
       "count": 9
     },
     {
@@ -30,27 +46,19 @@
       "count": 8
     },
     {
-      "term": "LLM",
-      "count": 8
+      "term": "UX",
+      "count": 7
     },
     {
-      "term": "テスト",
-      "count": 8
-    },
-    {
-      "term": "Ruby",
+      "term": "MCP",
       "count": 6
     },
     {
-      "term": "デザイン",
-      "count": 6
-    },
-    {
-      "term": "Python",
+      "term": "Copilot",
       "count": 5
     },
     {
-      "term": "生成AI",
+      "term": "Python",
       "count": 5
     },
     {
@@ -58,20 +66,8 @@
       "count": 4
     },
     {
-      "term": "UX",
-      "count": 4
-    },
-    {
       "term": "脆弱性",
       "count": 4
-    },
-    {
-      "term": "ChatGPT",
-      "count": 3
-    },
-    {
-      "term": "Copilot",
-      "count": 3
     },
     {
       "term": "Java",
@@ -86,11 +82,23 @@
       "count": 3
     },
     {
+      "term": "Ruby",
+      "count": 3
+    },
+    {
       "term": "プロンプト",
       "count": 3
     },
     {
+      "term": "ChatGPT",
+      "count": 2
+    },
+    {
       "term": "Codex",
+      "count": 2
+    },
+    {
+      "term": "DevOps",
       "count": 2
     },
     {
@@ -98,7 +106,7 @@
       "count": 2
     },
     {
-      "term": "DevOps",
+      "term": "Databricks",
       "count": 1
     },
     {
@@ -110,7 +118,7 @@
       "count": 1
     },
     {
-      "term": "MCP",
+      "term": "TypeScript",
       "count": 1
     },
     {
@@ -119,6 +127,10 @@
     },
     {
       "term": "フロントエンド",
+      "count": 1
+    },
+    {
+      "term": "プロダクトマネジメント",
       "count": 1
     }
   ]
