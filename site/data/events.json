@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:19:34+09:00",
+  "updated_at": "2026-12-24T10:24:55+09:00",
   "events": [
     {
       "event_id": 411004,
@@ -7,7 +7,7 @@
       "catch": "北陸 IT エンジニアカンファレンス",
       "started_at": "2027-01-08T10:30:00+09:00",
       "place": "富山国際会議場",
-      "accepted": 389,
+      "accepted": 410,
       "limit": 488,
       "matched_keywords": [
         "AI"
@@ -21,34 +21,12 @@
       "is_new": false
     },
     {
-      "event_id": 414710,
-      "title": "広木大地さん新刊先取り解説！現場で武器になる『ソフトウェアダークファクトリー』",
-      "catch": "",
-      "started_at": "2026-12-23T19:00:00+09:00",
-      "place": "オンライン",
-      "accepted": 301,
-      "limit": null,
-      "matched_keywords": [
-        "AI",
-        "エージェント",
-        "Web"
-      ],
-      "matched_categories": [
-        "AI",
-        "フロント"
-      ],
-      "url": "https://findy.connpass.com/event/414710/",
-      "join_url": "https://findy.connpass.com/event/414710/join/",
-      "image_url": "https://media.connpass.com/thumbs/50/80/508006ccbe9b10fcbf152b2b87220ee7.png",
-      "is_new": false
-    },
-    {
       "event_id": 415973,
       "title": "今こそ聞きたいソフトウェア設計 #5 ドキュメントだけでは、設計の知識は渡せない",
       "catch": "",
       "started_at": "2027-01-14T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 234,
+      "accepted": 240,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -70,7 +48,7 @@
       "catch": "Kinopee氏に聞く、これからのハーネスとの向き合い方",
       "started_at": "2027-01-19T19:15:00+09:00",
       "place": "オンライン",
-      "accepted": 158,
+      "accepted": 163,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -87,12 +65,31 @@
       "is_new": false
     },
     {
+      "event_id": 413813,
+      "title": "BuriKaigi 2027 懇親会 (一般)",
+      "catch": "勉強会は前座！鰤しゃぶこそが本編！",
+      "started_at": "2027-01-09T19:00:00+09:00",
+      "place": "オークスカナルパークホテル富山",
+      "accepted": 150,
+      "limit": 150,
+      "matched_keywords": [
+        "AI"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://connpass.com/event/413813/",
+      "join_url": "https://connpass.com/event/413813/join/",
+      "image_url": "https://media.connpass.com/thumbs/72/86/7286209354318f1434a9a82fee2f531d.png",
+      "is_new": false
+    },
+    {
       "event_id": 415595,
       "title": "消したファイル、プロはどう復元する？｜セキュリティ実演ライブ",
       "catch": "初心者歓迎！林憲明さんの実演を、まさると一緒に見ながら学ぼう",
       "started_at": "2027-01-15T21:00:00+09:00",
       "place": "Youtubeライブ",
-      "accepted": 142,
+      "accepted": 144,
       "limit": 200,
       "matched_keywords": [
         "AI",
@@ -113,7 +110,7 @@
       "catch": "～創業ストーリーと「AI診断×システム再構築」の技術的裏側～",
       "started_at": "2027-01-21T19:30:00+09:00",
       "place": "オンライン",
-      "accepted": 136,
+      "accepted": 140,
       "limit": 300,
       "matched_keywords": [
         "AI",
@@ -134,7 +131,7 @@
       "catch": "3年後には登壇者1,000人の祝祭へ",
       "started_at": "2027-01-19T19:00:00+09:00",
       "place": "株式会社NTTドコモビジネスX",
-      "accepted": 132,
+      "accepted": 133,
       "limit": 735,
       "matched_keywords": [
         "AI",
@@ -158,51 +155,12 @@
       "is_new": false
     },
     {
-      "event_id": 413813,
-      "title": "BuriKaigi 2027 懇親会 (一般)",
-      "catch": "勉強会は前座！鰤しゃぶこそが本編！",
-      "started_at": "2027-01-09T19:00:00+09:00",
-      "place": "オークスカナルパークホテル富山",
-      "accepted": 126,
-      "limit": 150,
-      "matched_keywords": [
-        "AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://connpass.com/event/413813/",
-      "join_url": "https://connpass.com/event/413813/join/",
-      "image_url": "https://media.connpass.com/thumbs/72/86/7286209354318f1434a9a82fee2f531d.png",
-      "is_new": false
-    },
-    {
-      "event_id": 415662,
-      "title": "第7回 関東Kaggler会",
-      "catch": "Kagglerがオフラインで集まれるイベントを関東で開催します！",
-      "started_at": "2027-01-15T12:30:00+09:00",
-      "place": "paiza株式会社",
-      "accepted": 119,
-      "limit": null,
-      "matched_keywords": [
-        "AI",
-        "RAG"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://kanto-kaggler.connpass.com/event/415662/",
-      "join_url": "https://kanto-kaggler.connpass.com/event/415662/join/",
-      "image_url": "https://media.connpass.com/thumbs/2c/77/2c77e656871f039a5bc19467d2f6729c.png",
-      "is_new": false
-    },
-    {
       "event_id": 416273,
       "title": "野溝のみぞうさんと学ぶ 攻撃者の視点で見るセキュリティ",
       "catch": "ライブデモで追うサイト乗っ取りの流れ",
       "started_at": "2027-01-19T19:00:00+09:00",
       "place": "オンライン配信",
-      "accepted": 116,
+      "accepted": 132,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -218,12 +176,32 @@
       "is_new": false
     },
     {
+      "event_id": 415662,
+      "title": "第7回 関東Kaggler会",
+      "catch": "Kagglerがオフラインで集まれるイベントを関東で開催します！",
+      "started_at": "2027-01-15T12:30:00+09:00",
+      "place": "paiza株式会社",
+      "accepted": 121,
+      "limit": null,
+      "matched_keywords": [
+        "AI",
+        "RAG"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://kanto-kaggler.connpass.com/event/415662/",
+      "join_url": "https://kanto-kaggler.connpass.com/event/415662/join/",
+      "image_url": "https://media.connpass.com/thumbs/2c/77/2c77e656871f039a5bc19467d2f6729c.png",
+      "is_new": false
+    },
+    {
       "event_id": 416497,
       "title": "Platform Engineering Meetup #17",
       "catch": "書籍「プラットフォームエンジニアリング実践ガイド」\t発売記念・先行販売会！",
       "started_at": "2027-01-20T18:30:00+09:00",
       "place": "AWS 麻布台ヒルズオフィス 36F Meeting Center Tokyo（MCT）",
-      "accepted": 109,
+      "accepted": 116,
       "limit": 652,
       "matched_keywords": [
         "AI",
@@ -235,7 +213,7 @@
       ],
       "url": "https://platformengineering.connpass.com/event/416497/",
       "join_url": "https://platformengineering.connpass.com/event/416497/join/",
-      "image_url": "https://media.connpass.com/thumbs/4c/ed/4ced0ec1c554852d07cfe595b065c58e.png",
+      "image_url": "https://media.connpass.com/thumbs/17/7d/177d1b42785ebcd06956c8f482c83ecf.png",
       "is_new": false
     },
     {
@@ -244,7 +222,7 @@
       "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
       "started_at": "2027-01-14T20:15:00+09:00",
       "place": "オンライン",
-      "accepted": 105,
+      "accepted": 108,
       "limit": 301,
       "matched_keywords": [
         "AI"
@@ -258,24 +236,28 @@
       "is_new": false
     },
     {
-      "event_id": 415583,
-      "title": "最強DB講義 #40 GraphRAG: 基礎から最新動向まで",
+      "event_id": 416611,
+      "title": "デザインシステムを組織に根付かせる試行錯誤〜導入から改善まで、エンジニアが取り組んだこと〜",
       "catch": "",
-      "started_at": "2026-12-23T13:00:00+09:00",
+      "started_at": "2027-01-21T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 103,
+      "accepted": 100,
       "limit": null,
       "matched_keywords": [
-        "LLM",
-        "RAG"
+        "AI",
+        "エージェント",
+        "React",
+        "フロントエンド",
+        "Web"
       ],
       "matched_categories": [
-        "AI"
+        "AI",
+        "フロント"
       ],
-      "url": "https://dblectures.connpass.com/event/415583/",
-      "join_url": "https://dblectures.connpass.com/event/415583/join/",
-      "image_url": "https://media.connpass.com/thumbs/45/4f/454f4e721c276e4b7bc91c0a5130cabb.png",
-      "is_new": true
+      "url": "https://findy.connpass.com/event/416611/",
+      "join_url": "https://findy.connpass.com/event/416611/join/",
+      "image_url": "https://media.connpass.com/thumbs/aa/0c/aa0c689643356543e5eee427d148333f.png",
+      "is_new": false
     }
   ]
 }
