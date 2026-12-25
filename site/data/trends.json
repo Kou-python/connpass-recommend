@@ -1,24 +1,28 @@
 {
-  "updated_at": "2026-12-24T10:24:55+09:00",
+  "updated_at": "2026-12-25T10:18:34+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 143
+      "count": 144
     },
     {
       "term": "AWS",
-      "count": 39
+      "count": 41
     },
     {
       "term": "エージェント",
-      "count": 18
+      "count": 20
     },
     {
       "term": "セキュリティ",
-      "count": 13
+      "count": 14
     },
     {
       "term": "Go",
+      "count": 13
+    },
+    {
+      "term": "テスト",
       "count": 11
     },
     {
@@ -30,10 +34,6 @@
       "count": 9
     },
     {
-      "term": "テスト",
-      "count": 9
-    },
-    {
       "term": "Claude",
       "count": 8
     },
@@ -42,12 +42,12 @@
       "count": 8
     },
     {
-      "term": "Web",
+      "term": "生成AI",
       "count": 8
     },
     {
-      "term": "生成AI",
-      "count": 8
+      "term": "Web",
+      "count": 7
     },
     {
       "term": "Python",
@@ -62,8 +62,20 @@
       "count": 5
     },
     {
+      "term": "Ruby",
+      "count": 5
+    },
+    {
       "term": "Azure",
       "count": 4
+    },
+    {
+      "term": "SRE",
+      "count": 4
+    },
+    {
+      "term": "Codex",
+      "count": 3
     },
     {
       "term": "Databricks",
@@ -71,14 +83,6 @@
     },
     {
       "term": "Java",
-      "count": 3
-    },
-    {
-      "term": "Ruby",
-      "count": 3
-    },
-    {
-      "term": "プロンプト",
       "count": 3
     },
     {
@@ -90,10 +94,6 @@
       "count": 2
     },
     {
-      "term": "Codex",
-      "count": 2
-    },
-    {
       "term": "DevOps",
       "count": 2
     },
@@ -102,11 +102,7 @@
       "count": 2
     },
     {
-      "term": "RAG",
-      "count": 2
-    },
-    {
-      "term": "SRE",
+      "term": "プロンプト",
       "count": 2
     },
     {
@@ -118,7 +114,15 @@
       "count": 1
     },
     {
+      "term": "RAG",
+      "count": 1
+    },
+    {
       "term": "React",
+      "count": 1
+    },
+    {
+      "term": "Rust",
       "count": 1
     },
     {
