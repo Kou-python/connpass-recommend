@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25T10:18:34+09:00",
+  "updated_at": "2026-12-26T10:07:41+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 144
+      "count": 151
     },
     {
       "term": "AWS",
@@ -11,7 +11,7 @@
     },
     {
       "term": "エージェント",
-      "count": 20
+      "count": 22
     },
     {
       "term": "セキュリティ",
@@ -26,24 +26,24 @@
       "count": 11
     },
     {
+      "term": "LLM",
+      "count": 10
+    },
+    {
       "term": "デザイン",
       "count": 10
     },
     {
-      "term": "LLM",
+      "term": "生成AI",
       "count": 9
-    },
-    {
-      "term": "Claude",
-      "count": 8
     },
     {
       "term": "UX",
       "count": 8
     },
     {
-      "term": "生成AI",
-      "count": 8
+      "term": "Claude",
+      "count": 7
     },
     {
       "term": "Web",
@@ -66,12 +66,12 @@
       "count": 5
     },
     {
-      "term": "Azure",
+      "term": "SRE",
       "count": 4
     },
     {
-      "term": "SRE",
-      "count": 4
+      "term": "Azure",
+      "count": 3
     },
     {
       "term": "Codex",
@@ -102,6 +102,10 @@
       "count": 2
     },
     {
+      "term": "Rust",
+      "count": 2
+    },
+    {
       "term": "プロンプト",
       "count": 2
     },
@@ -119,10 +123,6 @@
     },
     {
       "term": "React",
-      "count": 1
-    },
-    {
-      "term": "Rust",
       "count": 1
     },
     {
