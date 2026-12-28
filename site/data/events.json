@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:38:28+09:00",
+  "updated_at": "2026-12-28T09:58:25+09:00",
   "events": [
     {
       "event_id": 411004,
@@ -7,8 +7,8 @@
       "catch": "北陸 IT エンジニアカンファレンス",
       "started_at": "2027-01-08T10:30:00+09:00",
       "place": "富山国際会議場",
-      "accepted": 449,
-      "limit": 495,
+      "accepted": 452,
+      "limit": 496,
       "matched_keywords": [
         "AI"
       ],
@@ -21,15 +21,36 @@
       "is_new": false
     },
     {
+      "event_id": 416406,
+      "title": "catnoseさんに聞く『Paco』ができるまで 〜足して、削って、微調整を続けた7ヶ月間〜",
+      "catch": "「動く」と「出せる」の間にある、“ものづくり狂気”に迫ります！",
+      "started_at": "2027-01-26T12:00:00+09:00",
+      "place": "オンライン",
+      "accepted": 339,
+      "limit": null,
+      "matched_keywords": [
+        "AI",
+        "RAG"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://levtechlab.connpass.com/event/416406/",
+      "join_url": "https://levtechlab.connpass.com/event/416406/join/",
+      "image_url": "https://media.connpass.com/thumbs/d1/27/d1271d0853d3abd479b2308c51358452.png",
+      "is_new": false
+    },
+    {
       "event_id": 407296,
       "title": "Qiita 感謝祭",
       "catch": "Qiita ユーザーの皆さまに「ありがとう」を伝える、オフライン＋オンラインのハイブリッドイベント！",
       "started_at": "2027-01-23T13:00:00+09:00",
       "place": "ベルサール新宿グランド",
-      "accepted": 315,
+      "accepted": 335,
       "limit": null,
       "matched_keywords": [
         "AI",
+        "生成AI",
         "エージェント",
         "Web"
       ],
@@ -48,7 +69,7 @@
       "catch": "",
       "started_at": "2027-01-14T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 252,
+      "accepted": 255,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -70,7 +91,7 @@
       "catch": "OpenAI発のAIエージェント「Codex」を使ってソフトウェア開発を加速しよう！！",
       "started_at": "2027-01-20T18:00:00+09:00",
       "place": "東京ポートシティ竹芝オフィスタワー",
-      "accepted": 211,
+      "accepted": 226,
       "limit": 800,
       "matched_keywords": [
         "AI",
@@ -95,7 +116,7 @@
       "catch": "Kinopee氏に聞く、これからのハーネスとの向き合い方",
       "started_at": "2027-01-19T19:15:00+09:00",
       "place": "オンライン",
-      "accepted": 179,
+      "accepted": 182,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -117,7 +138,7 @@
       "catch": "3DGSの実践共有&交流イベント",
       "started_at": "2027-01-24T14:00:00+09:00",
       "place": "Abema Towers",
-      "accepted": 176,
+      "accepted": 177,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -139,7 +160,7 @@
       "catch": "初心者歓迎！林憲明さんの実演を、まさると一緒に見ながら学ぼう",
       "started_at": "2027-01-15T21:00:00+09:00",
       "place": "Youtubeライブ",
-      "accepted": 160,
+      "accepted": 163,
       "limit": 200,
       "matched_keywords": [
         "AI",
@@ -160,7 +181,7 @@
       "catch": "ライブデモで追うサイト乗っ取りの流れ",
       "started_at": "2027-01-19T19:00:00+09:00",
       "place": "オンライン配信",
-      "accepted": 158,
+      "accepted": 162,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -173,6 +194,26 @@
       "url": "https://lapras.connpass.com/event/416273/",
       "join_url": "https://lapras.connpass.com/event/416273/join/",
       "image_url": "https://media.connpass.com/thumbs/21/d0/21d0f7062e686a5e02d7d1c9872185fa.png",
+      "is_new": false
+    },
+    {
+      "event_id": 417157,
+      "title": "なんでもCopilot#117「コパで作るパワポ作成のメリットと落とし穴」",
+      "catch": "毎週やってます",
+      "started_at": "2027-01-06T20:00:00+09:00",
+      "place": "オンライン",
+      "accepted": 152,
+      "limit": 300,
+      "matched_keywords": [
+        "AI",
+        "生成AI"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://nandemo.connpass.com/event/417157/",
+      "join_url": "https://nandemo.connpass.com/event/417157/join/",
+      "image_url": "https://media.connpass.com/thumbs/52/c1/52c1886dd9e781aa6d93d15d38f2a095.png",
       "is_new": false
     },
     {
@@ -195,32 +236,12 @@
       "is_new": false
     },
     {
-      "event_id": 417157,
-      "title": "なんでもCopilot#117「コパで作るパワポ作成のメリットと落とし穴」",
-      "catch": "毎週やってます",
-      "started_at": "2027-01-06T20:00:00+09:00",
-      "place": "オンライン",
-      "accepted": 147,
-      "limit": 300,
-      "matched_keywords": [
-        "AI",
-        "生成AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://nandemo.connpass.com/event/417157/",
-      "join_url": "https://nandemo.connpass.com/event/417157/join/",
-      "image_url": "https://media.connpass.com/thumbs/52/c1/52c1886dd9e781aa6d93d15d38f2a095.png",
-      "is_new": false
-    },
-    {
       "event_id": 415573,
       "title": "【20歳起業家による特別講演】「診断して終わり」を終わらせる─セキュリティ×AX起業家が見据える未来",
       "catch": "～創業ストーリーと「AI診断×システム再構築」の技術的裏側～",
       "started_at": "2027-01-21T19:30:00+09:00",
       "place": "オンライン",
-      "accepted": 143,
+      "accepted": 146,
       "limit": 300,
       "matched_keywords": [
         "AI",
@@ -241,7 +262,7 @@
       "catch": "3年後には登壇者1,000人の祝祭へ",
       "started_at": "2027-01-19T19:00:00+09:00",
       "place": "株式会社NTTドコモビジネスX",
-      "accepted": 136,
+      "accepted": 137,
       "limit": 731,
       "matched_keywords": [
         "AI",
@@ -265,12 +286,59 @@
       "is_new": false
     },
     {
+      "event_id": 416340,
+      "title": "【初心者歓迎】はじめてのAI動画づくり！基本からいろんな作り方までまるごと学ぶ",
+      "catch": "マンガを動かすアニメーションから、AI映像生成・コードで作る演出まで。実演で一気に体験！",
+      "started_at": "2027-01-26T19:00:00+09:00",
+      "place": "オンライン",
+      "accepted": 136,
+      "limit": 1000,
+      "matched_keywords": [
+        "AI",
+        "Claude",
+        "生成AI",
+        "Web"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント"
+      ],
+      "url": "https://west-sec.connpass.com/event/416340/",
+      "join_url": "https://west-sec.connpass.com/event/416340/join/",
+      "image_url": "https://media.connpass.com/thumbs/df/cf/dfcfeff1a1f0ee771a11f9b535c0f57c.png",
+      "is_new": false
+    },
+    {
+      "event_id": 414527,
+      "title": "【最終増枠】カスタマーサクセスを、再定義する。",
+      "catch": "〜AI Nativeな事業におけるレベニュー組織の未来。〜",
+      "started_at": "2027-01-12T19:00:00+09:00",
+      "place": "株式会社ログラス本社",
+      "accepted": 130,
+      "limit": 130,
+      "matched_keywords": [
+        "AI",
+        "LLM",
+        "Web",
+        "PdM"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント",
+        "PdM"
+      ],
+      "url": "https://loglass-tech.connpass.com/event/414527/",
+      "join_url": "https://loglass-tech.connpass.com/event/414527/join/",
+      "image_url": "https://media.connpass.com/thumbs/c6/f2/c6f2493b74a9b769088a4c894e237b08.png",
+      "is_new": false
+    },
+    {
       "event_id": 416497,
       "title": "Platform Engineering Meetup #17",
       "catch": "書籍「プラットフォームエンジニアリング実践ガイド」\t発売記念・先行販売会！",
       "started_at": "2027-01-20T18:30:00+09:00",
       "place": "AWS 麻布台ヒルズオフィス 36F Meeting Center Tokyo（MCT）",
-      "accepted": 125,
+      "accepted": 128,
       "limit": 652,
       "matched_keywords": [
         "AI",
@@ -306,31 +374,12 @@
       "is_new": false
     },
     {
-      "event_id": 411379,
-      "title": "【Copilot認定資格_AB-730 勉強会】第4回 プロンプトとチャットの管理（45分）",
-      "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
-      "started_at": "2027-01-14T20:15:00+09:00",
-      "place": "オンライン",
-      "accepted": 112,
-      "limit": 301,
-      "matched_keywords": [
-        "AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://powerautomate-create.connpass.com/event/411379/",
-      "join_url": "https://powerautomate-create.connpass.com/event/411379/join/",
-      "image_url": "https://media.connpass.com/thumbs/15/a7/15a79b0969343e5dc98d532bbcf0b9a9.png",
-      "is_new": false
-    },
-    {
       "event_id": 416611,
       "title": "デザインシステムを組織に根付かせる試行錯誤〜導入から改善まで、エンジニアが取り組んだこと〜",
       "catch": "",
       "started_at": "2027-01-21T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 111,
+      "accepted": 115,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -349,12 +398,31 @@
       "is_new": false
     },
     {
+      "event_id": 411379,
+      "title": "【Copilot認定資格_AB-730 勉強会】第4回 プロンプトとチャットの管理（45分）",
+      "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
+      "started_at": "2027-01-14T20:15:00+09:00",
+      "place": "オンライン",
+      "accepted": 113,
+      "limit": 301,
+      "matched_keywords": [
+        "AI"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://powerautomate-create.connpass.com/event/411379/",
+      "join_url": "https://powerautomate-create.connpass.com/event/411379/join/",
+      "image_url": "https://media.connpass.com/thumbs/15/a7/15a79b0969343e5dc98d532bbcf0b9a9.png",
+      "is_new": false
+    },
+    {
       "event_id": 412979,
       "title": "エンジニアBooks 30分でわかる『ハーネス＆ループで自走するAI駆動開発』",
       "catch": "要件定義からテストまでをClaude Codeで実践",
       "started_at": "2027-01-13T19:00:00+09:00",
       "place": "YouTube配信",
-      "accepted": 100,
+      "accepted": 101,
       "limit": null,
       "matched_keywords": [
         "AI",
