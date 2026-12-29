@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T09:58:25+09:00",
+  "updated_at": "2026-12-29T12:40:19+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 150
+      "count": 160
     },
     {
       "term": "AWS",
-      "count": 40
+      "count": 43
     },
     {
       "term": "エージェント",
@@ -15,22 +15,26 @@
     },
     {
       "term": "Go",
-      "count": 15
+      "count": 17
     },
     {
       "term": "セキュリティ",
-      "count": 13
+      "count": 15
+    },
+    {
+      "term": "生成AI",
+      "count": 12
     },
     {
       "term": "テスト",
       "count": 11
     },
     {
-      "term": "生成AI",
+      "term": "LLM",
       "count": 10
     },
     {
-      "term": "LLM",
+      "term": "Copilot",
       "count": 9
     },
     {
@@ -38,20 +42,12 @@
       "count": 9
     },
     {
-      "term": "デザイン",
+      "term": "Claude",
       "count": 8
     },
     {
-      "term": "Claude",
-      "count": 6
-    },
-    {
-      "term": "Web",
-      "count": 6
-    },
-    {
-      "term": "Copilot",
-      "count": 5
+      "term": "デザイン",
+      "count": 8
     },
     {
       "term": "MCP",
@@ -67,11 +63,11 @@
     },
     {
       "term": "SRE",
-      "count": 4
+      "count": 5
     },
     {
-      "term": "Azure",
-      "count": 3
+      "term": "Web",
+      "count": 5
     },
     {
       "term": "Codex",
@@ -88,6 +84,10 @@
     {
       "term": "脆弱性",
       "count": 3
+    },
+    {
+      "term": "Azure",
+      "count": 2
     },
     {
       "term": "DevOps",
@@ -114,11 +114,11 @@
       "count": 1
     },
     {
-      "term": "GCP",
+      "term": "Docker",
       "count": 1
     },
     {
-      "term": "RAG",
+      "term": "GCP",
       "count": 1
     },
     {
