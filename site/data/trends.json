@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T10:55:59+09:00",
+  "updated_at": "2026-12-31T10:42:09+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 168
+      "count": 177
     },
     {
       "term": "AWS",
@@ -11,19 +11,15 @@
     },
     {
       "term": "エージェント",
-      "count": 24
+      "count": 25
     },
     {
       "term": "Go",
-      "count": 19
+      "count": 20
     },
     {
       "term": "セキュリティ",
-      "count": 15
-    },
-    {
-      "term": "テスト",
-      "count": 11
+      "count": 16
     },
     {
       "term": "生成AI",
@@ -35,6 +31,10 @@
     },
     {
       "term": "Claude",
+      "count": 9
+    },
+    {
+      "term": "テスト",
       "count": 9
     },
     {
@@ -54,15 +54,11 @@
       "count": 7
     },
     {
-      "term": "MCP",
-      "count": 5
-    },
-    {
-      "term": "Python",
-      "count": 5
-    },
-    {
       "term": "Ruby",
+      "count": 6
+    },
+    {
+      "term": "MCP",
       "count": 5
     },
     {
@@ -74,7 +70,15 @@
       "count": 4
     },
     {
+      "term": "Python",
+      "count": 4
+    },
+    {
       "term": "Databricks",
+      "count": 3
+    },
+    {
+      "term": "Docker",
       "count": 3
     },
     {
@@ -90,11 +94,11 @@
       "count": 2
     },
     {
-      "term": "Docker",
+      "term": "Java",
       "count": 2
     },
     {
-      "term": "Java",
+      "term": "React",
       "count": 2
     },
     {
@@ -123,10 +127,6 @@
     },
     {
       "term": "Kotlin",
-      "count": 1
-    },
-    {
-      "term": "React",
       "count": 1
     },
     {
