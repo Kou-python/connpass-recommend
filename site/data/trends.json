@@ -1,36 +1,40 @@
 {
-  "updated_at": "2026-12-31T10:42:09+09:00",
+  "updated_at": "2027-01-01T10:57:06+09:00",
   "trends": [
     {
       "term": "AI",
-      "count": 177
+      "count": 184
     },
     {
       "term": "AWS",
-      "count": 44
+      "count": 45
     },
     {
       "term": "エージェント",
-      "count": 25
+      "count": 26
     },
     {
       "term": "Go",
-      "count": 20
+      "count": 21
     },
     {
       "term": "セキュリティ",
       "count": 16
     },
     {
+      "term": "Web",
+      "count": 11
+    },
+    {
       "term": "生成AI",
       "count": 11
     },
     {
-      "term": "LLM",
+      "term": "Claude",
       "count": 10
     },
     {
-      "term": "Claude",
+      "term": "LLM",
       "count": 9
     },
     {
@@ -50,12 +54,12 @@
       "count": 8
     },
     {
-      "term": "Web",
-      "count": 7
-    },
-    {
       "term": "Ruby",
       "count": 6
+    },
+    {
+      "term": "Codex",
+      "count": 5
     },
     {
       "term": "MCP",
@@ -66,7 +70,11 @@
       "count": 5
     },
     {
-      "term": "Codex",
+      "term": "Azure",
+      "count": 4
+    },
+    {
+      "term": "Docker",
       "count": 4
     },
     {
@@ -78,16 +86,8 @@
       "count": 3
     },
     {
-      "term": "Docker",
-      "count": 3
-    },
-    {
       "term": "脆弱性",
       "count": 3
-    },
-    {
-      "term": "Azure",
-      "count": 2
     },
     {
       "term": "DevOps",
