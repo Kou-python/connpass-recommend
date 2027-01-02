@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:57:06+09:00",
+  "updated_at": "2027-01-02T11:00:31+09:00",
   "events": [
     {
       "event_id": 411004,
@@ -7,7 +7,7 @@
       "catch": "北陸 IT エンジニアカンファレンス",
       "started_at": "2027-01-08T10:30:00+09:00",
       "place": "富山国際会議場",
-      "accepted": 473,
+      "accepted": 475,
       "limit": 496,
       "matched_keywords": [
         "AI"
@@ -26,7 +26,7 @@
       "catch": "Qiita ユーザーの皆さまに「ありがとう」を伝える、オフライン＋オンラインのハイブリッドイベント！",
       "started_at": "2027-01-23T13:00:00+09:00",
       "place": "ベルサール新宿グランド",
-      "accepted": 390,
+      "accepted": 396,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -49,7 +49,7 @@
       "catch": "「動く」と「出せる」の間にある、“ものづくり狂気”に迫ります！",
       "started_at": "2027-01-26T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 343,
+      "accepted": 344,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -69,7 +69,7 @@
       "catch": "OpenAI発のAIエージェント「Codex」を使ってソフトウェア開発を加速しよう！！",
       "started_at": "2027-01-20T18:00:00+09:00",
       "place": "東京ポートシティ竹芝オフィスタワー",
-      "accepted": 274,
+      "accepted": 286,
       "limit": 800,
       "matched_keywords": [
         "AI",
@@ -94,7 +94,7 @@
       "catch": "",
       "started_at": "2027-01-14T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 265,
+      "accepted": 267,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -116,7 +116,7 @@
       "catch": "",
       "started_at": "2027-01-27T19:00:00+09:00",
       "place": "オンライン",
-      "accepted": 245,
+      "accepted": 246,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -128,6 +128,27 @@
       "url": "https://levtechlab.connpass.com/event/414176/",
       "join_url": "https://levtechlab.connpass.com/event/414176/join/",
       "image_url": "https://media.connpass.com/thumbs/7b/5e/7b5e03861a137ed6374eed4acf6dce0c.png",
+      "is_new": false
+    },
+    {
+      "event_id": 416273,
+      "title": "野溝のみぞうさんと学ぶ 攻撃者の視点で見るセキュリティ",
+      "catch": "ライブデモで追うサイト乗っ取りの流れ",
+      "started_at": "2027-01-19T19:00:00+09:00",
+      "place": "オンライン配信",
+      "accepted": 200,
+      "limit": null,
+      "matched_keywords": [
+        "AI",
+        "Web"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント"
+      ],
+      "url": "https://lapras.connpass.com/event/416273/",
+      "join_url": "https://lapras.connpass.com/event/416273/join/",
+      "image_url": "https://media.connpass.com/thumbs/21/d0/21d0f7062e686a5e02d7d1c9872185fa.png",
       "is_new": false
     },
     {
@@ -155,33 +176,12 @@
       "is_new": false
     },
     {
-      "event_id": 416273,
-      "title": "野溝のみぞうさんと学ぶ 攻撃者の視点で見るセキュリティ",
-      "catch": "ライブデモで追うサイト乗っ取りの流れ",
-      "started_at": "2027-01-19T19:00:00+09:00",
-      "place": "オンライン配信",
-      "accepted": 194,
-      "limit": null,
-      "matched_keywords": [
-        "AI",
-        "Web"
-      ],
-      "matched_categories": [
-        "AI",
-        "フロント"
-      ],
-      "url": "https://lapras.connpass.com/event/416273/",
-      "join_url": "https://lapras.connpass.com/event/416273/join/",
-      "image_url": "https://media.connpass.com/thumbs/21/d0/21d0f7062e686a5e02d7d1c9872185fa.png",
-      "is_new": false
-    },
-    {
       "event_id": 414958,
       "title": "そのハーネス、もう負債になっていませんか？ 「残す・手放す」の判断基準（登壇者：Kinopeeさん）",
       "catch": "Kinopee氏に聞く、これからのハーネスとの向き合い方",
       "started_at": "2027-01-19T19:15:00+09:00",
       "place": "オンライン",
-      "accepted": 188,
+      "accepted": 190,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -225,7 +225,7 @@
       "catch": "毎週やってます",
       "started_at": "2027-01-06T20:00:00+09:00",
       "place": "オンライン",
-      "accepted": 168,
+      "accepted": 174,
       "limit": 300,
       "matched_keywords": [
         "AI",
@@ -245,7 +245,7 @@
       "catch": "初心者歓迎！林憲明さんの実演を、まさると一緒に見ながら学ぼう",
       "started_at": "2027-01-15T21:00:00+09:00",
       "place": "Youtubeライブ",
-      "accepted": 167,
+      "accepted": 169,
       "limit": 200,
       "matched_keywords": [
         "AI",
@@ -285,7 +285,7 @@
       "catch": "マンガを動かすアニメーションから、AI映像生成・コードで作る演出まで。実演で一気に体験！",
       "started_at": "2027-01-26T19:00:00+09:00",
       "place": "オンライン",
-      "accepted": 149,
+      "accepted": 150,
       "limit": 1000,
       "matched_keywords": [
         "AI",
@@ -329,7 +329,7 @@
       "catch": "3年後には登壇者1,000人の祝祭へ",
       "started_at": "2027-01-19T19:00:00+09:00",
       "place": "株式会社NTTドコモビジネスX",
-      "accepted": 142,
+      "accepted": 144,
       "limit": 731,
       "matched_keywords": [
         "AI",
@@ -403,7 +403,7 @@
       "catch": "",
       "started_at": "2027-01-21T12:00:00+09:00",
       "place": "オンライン",
-      "accepted": 127,
+      "accepted": 129,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -422,12 +422,31 @@
       "is_new": false
     },
     {
+      "event_id": 411379,
+      "title": "【Copilot認定資格_AB-730 勉強会】第4回 プロンプトとチャットの管理（45分）",
+      "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
+      "started_at": "2027-01-14T20:15:00+09:00",
+      "place": "オンライン",
+      "accepted": 127,
+      "limit": 301,
+      "matched_keywords": [
+        "AI"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://powerautomate-create.connpass.com/event/411379/",
+      "join_url": "https://powerautomate-create.connpass.com/event/411379/join/",
+      "image_url": "https://media.connpass.com/thumbs/15/a7/15a79b0969343e5dc98d532bbcf0b9a9.png",
+      "is_new": false
+    },
+    {
       "event_id": 415662,
       "title": "第7回 関東Kaggler会",
       "catch": "Kagglerがオフラインで集まれるイベントを関東で開催します！",
       "started_at": "2027-01-15T12:30:00+09:00",
       "place": "paiza株式会社",
-      "accepted": 124,
+      "accepted": 125,
       "limit": null,
       "matched_keywords": [
         "AI",
@@ -442,46 +461,24 @@
       "is_new": false
     },
     {
-      "event_id": 411379,
-      "title": "【Copilot認定資格_AB-730 勉強会】第4回 プロンプトとチャットの管理（45分）",
-      "catch": "AB-730 の学習ガイドの項目を、たとえの図と演習で。1回45分",
-      "started_at": "2027-01-14T20:15:00+09:00",
+      "event_id": 417478,
+      "title": "【オンライン】Happy Muse Year! 第1部「AIエージェント入門：Museハンズオン」",
+      "catch": "【初心者・学生参加歓迎】大学講師によるMuseハンズオン。安全な設定や使い方を学ぼう！アーカイブ有り",
+      "started_at": "2027-01-02T11:00:00+09:00",
       "place": "オンライン",
-      "accepted": 122,
-      "limit": 301,
-      "matched_keywords": [
-        "AI"
-      ],
-      "matched_categories": [
-        "AI"
-      ],
-      "url": "https://powerautomate-create.connpass.com/event/411379/",
-      "join_url": "https://powerautomate-create.connpass.com/event/411379/join/",
-      "image_url": "https://media.connpass.com/thumbs/15/a7/15a79b0969343e5dc98d532bbcf0b9a9.png",
-      "is_new": false
-    },
-    {
-      "event_id": 412979,
-      "title": "エンジニアBooks 30分でわかる『ハーネス＆ループで自走するAI駆動開発』",
-      "catch": "要件定義からテストまでをClaude Codeで実践",
-      "started_at": "2027-01-13T19:00:00+09:00",
-      "place": "YouTube配信",
-      "accepted": 109,
+      "accepted": 124,
       "limit": null,
       "matched_keywords": [
         "AI",
-        "LLM",
-        "Claude",
-        "RAG",
         "エージェント"
       ],
       "matched_categories": [
         "AI"
       ],
-      "url": "https://infra-eng-books.connpass.com/event/412979/",
-      "join_url": "https://infra-eng-books.connpass.com/event/412979/join/",
-      "image_url": "https://media.connpass.com/thumbs/ea/0d/ea0dc55c5abdde83cf0b246f6cf899f0.png",
-      "is_new": false
+      "url": "https://osaka-driven-dev.connpass.com/event/417478/",
+      "join_url": "https://osaka-driven-dev.connpass.com/event/417478/join/",
+      "image_url": "https://media.connpass.com/thumbs/ae/35/ae352fed9690fc69fc3b4b26a6204803.png",
+      "is_new": true
     },
     {
       "event_id": 417625,
@@ -489,7 +486,7 @@
       "catch": "デザイナー×エンジニア×マーケターが語る、制作現場のリアルと未来",
       "started_at": "2027-01-15T20:00:00+09:00",
       "place": "オンライン開催",
-      "accepted": 109,
+      "accepted": 113,
       "limit": 200,
       "matched_keywords": [
         "AI",
@@ -508,12 +505,56 @@
       "is_new": false
     },
     {
+      "event_id": 412979,
+      "title": "エンジニアBooks 30分でわかる『ハーネス＆ループで自走するAI駆動開発』",
+      "catch": "要件定義からテストまでをClaude Codeで実践",
+      "started_at": "2027-01-13T19:00:00+09:00",
+      "place": "YouTube配信",
+      "accepted": 111,
+      "limit": null,
+      "matched_keywords": [
+        "AI",
+        "LLM",
+        "Claude",
+        "RAG",
+        "エージェント"
+      ],
+      "matched_categories": [
+        "AI"
+      ],
+      "url": "https://infra-eng-books.connpass.com/event/412979/",
+      "join_url": "https://infra-eng-books.connpass.com/event/412979/join/",
+      "image_url": "https://media.connpass.com/thumbs/ea/0d/ea0dc55c5abdde83cf0b246f6cf899f0.png",
+      "is_new": false
+    },
+    {
+      "event_id": 415658,
+      "title": "IPA量子コンピューティング技術勉強会4-ITの視点で読み解く量子コンピュータ",
+      "catch": "",
+      "started_at": "2027-01-19T19:00:00+09:00",
+      "place": "Zoomウェビナー",
+      "accepted": 106,
+      "limit": 500,
+      "matched_keywords": [
+        "AI",
+        "Web"
+      ],
+      "matched_categories": [
+        "AI",
+        "フロント"
+      ],
+      "url": "https://mitoutg.connpass.com/event/415658/",
+      "join_url": "https://mitoutg.connpass.com/event/415658/join/",
+      "image_url": "https://media.connpass.com/thumbs/71/f3/71f32e6f2afbe17432a16df691d4ecab.png",
+      "is_new": false
+    },
+    {
       "event_id": 415468,
       "title": "「届け方」を仕組みにする ー 現場から始める情報アクセシビリティ｜A11y Tokyo Meetup",
       "catch": "書籍『情報アクセシビリティのはじめかた』著者、伊藤芳浩さんとmaddy（杉吉真奈）さんを迎えて",
       "started_at": "2027-01-18T19:30:00+09:00",
       "place": "LODGE（LINEヤフー株式会社　紀尾井町オフィス）",
-      "accepted": 104,
+      "accepted": 105,
       "limit": null,
       "matched_keywords": [
         "フロントエンド",
@@ -530,33 +571,12 @@
       "is_new": false
     },
     {
-      "event_id": 415658,
-      "title": "IPA量子コンピューティング技術勉強会4-ITの視点で読み解く量子コンピュータ",
-      "catch": "",
-      "started_at": "2027-01-19T19:00:00+09:00",
-      "place": "Zoomウェビナー",
-      "accepted": 104,
-      "limit": 500,
-      "matched_keywords": [
-        "AI",
-        "Web"
-      ],
-      "matched_categories": [
-        "AI",
-        "フロント"
-      ],
-      "url": "https://mitoutg.connpass.com/event/415658/",
-      "join_url": "https://mitoutg.connpass.com/event/415658/join/",
-      "image_url": "https://media.connpass.com/thumbs/71/f3/71f32e6f2afbe17432a16df691d4ecab.png",
-      "is_new": false
-    },
-    {
       "event_id": 414290,
       "title": "なぜ今、レイクハウスなのか",
       "catch": "― DWH・データレイクの歴史から読み解く、クラウド時代の分析基盤 ー",
       "started_at": "2027-01-20T18:00:00+09:00",
       "place": "オンライン",
-      "accepted": 104,
+      "accepted": 105,
       "limit": null,
       "matched_keywords": [
         "AI",
